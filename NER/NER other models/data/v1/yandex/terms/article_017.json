@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_017\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"расчёт средних многолетних характеристик зимнего Азиатского антициклона\"}, {\"category\": \"OBJECT\", \"surface\": \"зимний Азиатский антициклон\"}, {\"category\": \"DATA\", \"surface\": \"материалы Справочной монографии и Синоптические бюллетени\"}, {\"category\": \"METRIC\", \"surface\": \"средние многолетние характеристики зимнего Азиатского антициклона, давление в центре\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "2896",
+      "completionTokens": "107",
+      "totalTokens": "3003",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

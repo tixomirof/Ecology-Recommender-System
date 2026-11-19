@@ -1,0 +1,101 @@
+{
+  "article_id": "article_025",
+  "annotations": [
+    {
+      "category": "METRIC",
+      "surface": "стоимость жизненного цикла"
+    },
+    {
+      "category": "METRIC",
+      "surface": "углеродный след"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "биогазовых установок"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Модель «input - output»"
+    },
+    {
+      "category": "DATA",
+      "surface": "10 лет эксплуатации"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Сравнительный анализ биогазовых установок с учетом экономических затрат и экологических результатов в жизненном цикле"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "пивной дробины"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "птичьего помета"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "навоза крупного рогатого скота и свиней"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "навоза и отходов зерновых"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ГК «Корпорация «ГазЭнергоСтрой»"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "«ЗОРГ»"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "WELtek BioPower"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ГНУ СКНИИЖ"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "«ZORGBiogasAG»"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Чистая годовая экономия"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Период окупаемости"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Чистый дисконтированный доход"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Сокращение потребления природного газа"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Сокращение потребления электроэнергии"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Сокращение выбросов СО2"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Затраты ЖЦ на единицу получения энергии"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Затраты ЖЦ на 1 т отходов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Затраты ЖЦ на 1 т С02 экв."
+    }
+  ]
+}

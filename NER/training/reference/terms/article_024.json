@@ -1,0 +1,73 @@
+{
+  "article_id": "article_024",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "наилучших доступных технологий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ОАО «Газпром»"
+    },
+    {
+      "category": "METRIC",
+      "surface": "выбросы парниковых газов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "энергоэффективности"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "метана"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "мобильных компрессорных станций"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "азотной компрессорной станции (КС)"
+    },
+    {
+      "category": "METRIC",
+      "surface": "экономию природного газа"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сухих газодинамических уплотнений газоперекачивающих агрегатов (ГПА)"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сменно-проточных частей (СПЧ)"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Утилизация попутного нефтяного газа (ПНГ)"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Утилизация переточного газа в газопровод с применением компрессорной станции"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "эжекционных технологий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Устранение утечек метана"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "газотранспортной системы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "возобновляемых источников энергии"
+    },
+    {
+      "category": "DATA",
+      "surface": "Динамика выбросов парниковых газов ОАО «Газпром», 2008—2012 гг."
+    }
+  ]
+}

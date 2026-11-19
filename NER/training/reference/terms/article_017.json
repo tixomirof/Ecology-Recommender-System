@@ -1,0 +1,65 @@
+{
+  "article_id": "article_017",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "Анализ сезонного изменения характеристик Сибирского максимума"
+    },
+    {
+      "category": "METHOD",
+      "surface": "анализ долготного смещения"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "зимний Азиатский антициклон"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Азорский максимум"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Исландский минимум"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Алеутский минимум"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Гонолульский максимум"
+    },
+    {
+      "category": "DATA",
+      "surface": "материалы Справочной монографии"
+    },
+    {
+      "category": "DATA",
+      "surface": "Синоптические бюллетени"
+    },
+    {
+      "category": "DATA",
+      "surface": "с 1950 по 2010 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "Стабилизация (1950-1974)"
+    },
+    {
+      "category": "DATA",
+      "surface": "Вторая волна глобального потепления (1975-2010)"
+    },
+    {
+      "category": "METRIC",
+      "surface": "давление в центре"
+    },
+    {
+      "category": "METRIC",
+      "surface": "широта"
+    },
+    {
+      "category": "METRIC",
+      "surface": "долгота"
+    }
+  ]
+}

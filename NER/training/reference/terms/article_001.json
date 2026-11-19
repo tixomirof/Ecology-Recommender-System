@@ -1,0 +1,141 @@
+{
+  "article_id": "article_001",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "междуречье Ваги и Северной Двины"
+    },
+    {
+      "category": "METRIC",
+      "surface": "коэффициент Коула"
+    },
+    {
+      "category": "METRIC",
+      "surface": "численность"
+    },
+    {
+      "category": "DATA",
+      "surface": "начиная с 1992 года"
+    },
+    {
+      "category": "METHOD",
+      "surface": "стандартными методами составления геоботанических описаний"
+    },
+    {
+      "category": "METHOD",
+      "surface": "рекогносцировочных маршрутов"
+    },
+    {
+      "category": "DATA",
+      "surface": "более 600 геоботанических описаний"
+    },
+    {
+      "category": "DATA",
+      "surface": "литературным источникам"
+    },
+    {
+      "category": "METHOD",
+      "surface": "ежегодных учетах млекопитающих в летний период"
+    },
+    {
+      "category": "METHOD",
+      "surface": "зимние учеты млекопитающих и птиц"
+    },
+    {
+      "category": "METHOD",
+      "surface": "стационарных ловушко-ли-ниях и ловчих канавках"
+    },
+    {
+      "category": "DATA",
+      "surface": "Ежегодный объем учетов составляет от 200 до 500 ло-вушко-суток, 120-300 канавко-суток, общая протяженность ЗМУ за все годы - 3520 км"
+    },
+    {
+      "category": "DATA",
+      "surface": "фаунистиче-скими сводками"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "липа мелколистная"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "живучка ползучая"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "копытень европейский"
+    },
+    {
+      "category": "METRIC",
+      "surface": "постоянство видов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "медуница неясная"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "лютик кашубский"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ландыш майский"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "колокольчик широколистный"
+    },
+    {
+      "category": "METHOD",
+      "surface": "шкалам увлажнения и богатства-засоления почв Л.Г. Раменского"
+    },
+    {
+      "category": "METRIC",
+      "surface": "увлажнения"
+    },
+    {
+      "category": "METRIC",
+      "surface": "богатства почв"
+    },
+    {
+      "category": "METRIC",
+      "surface": "видовой насыщенности"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Microtus arvalis obscurus"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "кабан"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "водяная кутора"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "енотовидная собака"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "заяц-русак"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "мышь-малютка"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "полевая мышь"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "барсук"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "лесная мышовка"
+    }
+  ]
+}

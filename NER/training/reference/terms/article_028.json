@@ -1,0 +1,53 @@
+{
+  "article_id": "article_028",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "возобновляемой энергии"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "природного газа"
+    },
+    {
+      "category": "METRIC",
+      "surface": "выбросов СО2"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "водорода"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "газоводородных энергоносителей"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "газотранспортной инфраструктуры"
+    },
+    {
+      "category": "METRIC",
+      "surface": "эффективности использования оборудования у конечного потребителя"
+    },
+    {
+      "category": "METHOD",
+      "surface": "ТРИЗ"
+    },
+    {
+      "category": "DATA",
+      "surface": "общая длина газопроводов более 38 тыс. км"
+    },
+    {
+      "category": "DATA",
+      "surface": "общая активная емкость подземных газохранилищ (ПГХ) 31 млрд м3"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "электролизных ячеек"
+    },
+    {
+      "category": "METRIC",
+      "surface": "энергетической эффективности электролиза"
+    }
+  ]
+}

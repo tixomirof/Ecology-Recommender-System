@@ -1,0 +1,85 @@
+{
+  "article_id": "article_027",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "обобщенная математическая модель эколого-экономического и энергетического воздействия на окружающую среду"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "механизма чистого развития"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "возобновляемых источников энергии"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Центральной Азии"
+    },
+    {
+      "category": "METRIC",
+      "surface": "выбросы парниковых газов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "аридных экосистем Центральной Азии"
+    },
+    {
+      "category": "METRIC",
+      "surface": "природоохранные затраты"
+    },
+    {
+      "category": "METRIC",
+      "surface": "экономический ущерб от экологических нарушений"
+    },
+    {
+      "category": "METHOD",
+      "surface": "модифицированная модель Лотки - Вольтерры"
+    },
+    {
+      "category": "DATA",
+      "surface": "Выбросы парниковых газов в окружающую среду странами Центральной Азии по имеющимся данным [22]"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "биомассы"
+    },
+    {
+      "category": "METRIC",
+      "surface": "экономический потенциал"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Валовой потенциал"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "солнечная энергия"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ветровая энергия"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "геотермальная энергия"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "гидроэнергия"
+    },
+    {
+      "category": "METRIC",
+      "surface": "технический потенциал"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "дизельных пере- движных насосных станций"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "солнечной фотоэлектрической станции"
+    }
+  ]
+}

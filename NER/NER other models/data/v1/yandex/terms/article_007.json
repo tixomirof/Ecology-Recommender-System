@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_007\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"искусственное прогревание мерзлотного слоя почвы\"}, {\"category\": \"METHOD\", \"surface\": \"метод газовой хроматографии с разными детекторами (FID, IR, и ECD)\"}, {\"category\": \"METHOD\", \"surface\": \"метод субстрат-индуцированного дыхания (СИД)\"}, {\"category\": \"OBJECT\", \"surface\": \"криогенные почвы лиственничников Центральной Эвенкии\"}, {\"category\": \"OBJECT\", \"surface\": \"микробные комплексы\"}, {\"category\": \"DATA\", \"surface\": \"количество выделенного метана по месяцам и в среднем в течение вегетационного сезона\"}, {\"category\": \"DATA\", \"surface\": \"базальное дыхание (БД), микробная биомасса (БМ), метаболический коэффициент (qCO2)\"}, {\"category\": \"METRIC\", \"surface\": \"микробиологическая активность\"}, {\"category\": \"METRIC\", \"surface\": \"эмиссия метана и диоксида углерода (CH4, CO2)\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "4057",
+      "completionTokens": "229",
+      "totalTokens": "4286",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

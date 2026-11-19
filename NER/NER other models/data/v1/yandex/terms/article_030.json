@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_030\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"количественный анализ данных факторов\"}, {\"category\": \"OBJECT\", \"surface\": \"энергоэффективность углеэнергетических технологий\"}, {\"category\": \"DATA\", \"surface\": \"потенциал снижения эмиссии парниковых газов\"}, {\"category\": \"METRIC\", \"surface\": \"выбросы парниковых газов\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "4992",
+      "completionTokens": "89",
+      "totalTokens": "5081",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_018\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"алгоритмы формализованным описанием вычислительных схем определения величин выбросов метана и закиси азота\"}, {\"category\": \"OBJECT\", \"surface\": \"полигоны твёрдых бытовых отходов\"}, {\"category\": \"OBJECT\", \"surface\": \"промышленные и хозяйственно-бытовые сточные воды\"}, {\"category\": \"OBJECT\", \"surface\": \"выбросы метана и закиси азота\"}, {\"category\": \"DATA\", \"surface\": \"данные Госстата Украины по статистической форме отчётности № 1-отходы «Обращение с отходами»\"}, {\"category\": \"DATA\", \"surface\": \"статистическая форма № 2-ТП (водхоз)\"}, {\"category\": \"METRIC\", \"surface\": \"величины выбросов метана от полигонов ТБО\"}, {\"category\": \"METRIC\", \"surface\": \"величины выбросов закиси азота от промышленных сточных вод и жизнедеятельности населения\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "10349",
+      "completionTokens": "212",
+      "totalTokens": "10561",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_021\", \"annotations\": [{\"category\": \"OBJECT\", \"surface\": \"водородная энергетика\"}, {\"category\": \"OBJECT\", \"surface\": \"система солнечно-водородной энергетики\"}, {\"category\": \"OBJECT\", \"surface\": \"система синтетического ископаемого топлива\"}, {\"category\": \"OBJECT\", \"surface\": \"ископаемые виды топлива\"}, {\"category\": \"DATA\", \"surface\": \"ущерб для ОС в 1998 г. в долларах США за ГДж\"}, {\"category\": \"DATA\", \"surface\": \"мировое потребление ископаемых видов топлива\"}, {\"category\": \"METRIC\", \"surface\": \"фактор двигательной силы\"}, {\"category\": \"METRIC\", \"surface\": \"ущерб, нанесённый ОС\"}, {\"category\": \"METRIC\", \"surface\": \"эффективность использования\"}, {\"category\": \"METRIC\", \"surface\": \"безопасность топлива\"}, {\"category\": \"METHOD\", \"surface\": \"сравнение характеристик энергосистем\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "14059",
+      "completionTokens": "208",
+      "totalTokens": "14267",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

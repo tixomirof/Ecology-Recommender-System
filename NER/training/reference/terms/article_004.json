@@ -1,0 +1,93 @@
+{
+  "article_id": "article_004",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "люцерны"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Саратовского Заволжья"
+    },
+    {
+      "category": "METRIC",
+      "surface": "испаряемость"
+    },
+    {
+      "category": "METHOD",
+      "surface": "математическая ресурсосберегающая модель режима орошения люцерны"
+    },
+    {
+      "category": "METHOD",
+      "surface": "формуле Н.Н. Иванова"
+    },
+    {
+      "category": "METRIC",
+      "surface": "среднесуточная температура воздуха"
+    },
+    {
+      "category": "METRIC",
+      "surface": "относительная влажность воздуха"
+    },
+    {
+      "category": "DATA",
+      "surface": "1 вариант: 70 - 100% НВ; 2 вариант: 75 - 100% НВ; 3 вариант: 65 - 90% НВ; 4 вариант: 60 - 90% НВ"
+    },
+    {
+      "category": "DATA",
+      "surface": "продолжительность вегетационного периода люцерны была принята с 21 апреля по 20 октября и составила 183 дня"
+    },
+    {
+      "category": "DATA",
+      "surface": "Расчетный слой почвы h = 0,8 м"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "темно-каштановых почв"
+    },
+    {
+      "category": "DATA",
+      "surface": "в 2006-2009 г.г."
+    },
+    {
+      "category": "METRIC",
+      "surface": "Суммарное водопотребление"
+    },
+    {
+      "category": "METHOD",
+      "surface": "MS Excel"
+    },
+    {
+      "category": "METRIC",
+      "surface": "осадки"
+    },
+    {
+      "category": "METRIC",
+      "surface": "количество поливов"
+    },
+    {
+      "category": "METHOD",
+      "surface": "формуле Затинацкого С.В."
+    },
+    {
+      "category": "METRIC",
+      "surface": "поливная норма"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Оросительная норма за вегетационный период"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Средняя влажность почвы за вегетационный период"
+    },
+    {
+      "category": "METHOD",
+      "surface": "полиномом второй степени"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Величина достоверности аппроксимации"
+    }
+  ]
+}

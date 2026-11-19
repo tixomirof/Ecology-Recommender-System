@@ -1,0 +1,85 @@
+{
+  "article_id": "article_018",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "вычислительных схем определения величин выбросов метана и закиси азота"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "полигонов твердых бытовых отходов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "промышленных СВ"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "хозяйственно-бытовых СВ"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "закиси азота"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "метана"
+    },
+    {
+      "category": "DATA",
+      "surface": "данных Госстата Украины по статистической форме отчетности № 1 -отходы «Обращение с отходами»"
+    },
+    {
+      "category": "DATA",
+      "surface": "данные Минрегионстроя Украины"
+    },
+    {
+      "category": "DATA",
+      "surface": "статистическая форма № 2-ТП (водхоз)"
+    },
+    {
+      "category": "DATA",
+      "surface": "B0 (кг СН4/ кг БПК) = 0,6"
+    },
+    {
+      "category": "DATA",
+      "surface": "Ddom (кг БПК /тыс. чел /год) = 18250"
+    },
+    {
+      "category": "METRIC",
+      "surface": "количество выбросов метана"
+    },
+    {
+      "category": "METRIC",
+      "surface": "выбросы закиси азота"
+    },
+    {
+      "category": "METRIC",
+      "surface": "коэффициент выбросов метана"
+    },
+    {
+      "category": "METRIC",
+      "surface": "потенциал образования метана"
+    },
+    {
+      "category": "METRIC",
+      "surface": "эффективность удаления ХПК"
+    },
+    {
+      "category": "METRIC",
+      "surface": "эффективность удаления БПК"
+    },
+    {
+      "category": "METRIC",
+      "surface": "концентрация азота"
+    },
+    {
+      "category": "METRIC",
+      "surface": "общая численность населения"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Годовое потребление протеина на душу населения"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_005\", \"annotations\": [{\"category\": \"TASK\", \"surface\": \"The paper presents the preliminary results of the evaluation of modern carbon pools and the level of its deposit in the ecosystems of the Altai Republic.\"}, {\"category\": \"RESULT\", \"surface\": \"The researchers can conclude that the carbon balance in all ecosystems in the region is positive, and that the rate of emission of CO2-eq. (0.03 t/ha/year) on the territory is one of the lowest in the Russian Federation.\"}, {\"category\": \"RESULT\", \"surface\": \"The preliminary data on the sizes of the deposit and the loss of the carbon in the forest ecosystems of the Altai Republic show that the chief factors of the accumulation of carbon is the growth of phitomass of the tree stratum of the forest fund - 2.71 Mt/ year, what is 0.8 per cent of carbon stock in the aboveground tree stratum.\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "7898",
+      "completionTokens": "210",
+      "totalTokens": "8108",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_029\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"предварительные расчеты запасов органического углерода\"}, {\"category\": \"OBJECT\", \"surface\": \"почвенный углерод\"}, {\"category\": \"DATA\", \"surface\": \"химические и физические показатели почвы с ненарушенным сложением, полученные на территории Казахстана эмпирическим путем разными авторами и опубликованные в различное время\"}, {\"category\": \"METRIC\", \"surface\": \"запас углерода в поверхностном горизонте почвы 0.0,3 м на площади земли один гектар, т/га\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "6872",
+      "completionTokens": "125",
+      "totalTokens": "6997",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

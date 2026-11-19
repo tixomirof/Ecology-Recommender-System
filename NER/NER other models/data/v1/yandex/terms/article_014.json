@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_014\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"дендрохронологические измерения\"}, {\"category\": \"OBJECT\", \"surface\": \"дельта р. Лены\"}, {\"category\": \"OBJECT\", \"surface\": \"арктический плавник\"}, {\"category\": \"DATA\", \"surface\": \"материалы экспедиционных работ 2013-2014 гг.\"}, {\"category\": \"METRIC\", \"surface\": \"длительность хронологии\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "6387",
+      "completionTokens": "110",
+      "totalTokens": "6497",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "article_id": "article_029",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "органического углерода"
+    },
+    {
+      "category": "METRIC",
+      "surface": "содержание гумуса"
+    },
+    {
+      "category": "DATA",
+      "surface": "химические и физические показатели почвы с ненарушенным сложением, полученные на территории Казахстана эмпирическим путем разными авторами и опубликованные в различное время в источниках [4, 6, 7, 12, 13, 14, 15]"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "почвы с ненарушенным сложением"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Казахстана"
+    },
+    {
+      "category": "METRIC",
+      "surface": "объемную массу"
+    },
+    {
+      "category": "METRIC",
+      "surface": "долю крупных фракций"
+    },
+    {
+      "category": "METRIC",
+      "surface": "запас углерода в поверхностном горизонте почвы 0.0,3 м"
+    },
+    {
+      "category": "METHOD",
+      "surface": "линейной интерполяции (экстраполяции) значений из смежных горизонтов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Серые лесные лесостепной зоны"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Черноземы обыкновенные степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Черноземы южные степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Лугово-черноземные степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Темно-каштановые степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Каштановые степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Лугово-каштановые степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Светло-каштановые полупустынные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "пески"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Солонцы лугово-степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Бурые пустынные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Серо-бурые"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Солонцы пустынные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Солончаки"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Сероземы луговые"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Светло-каштановые предгорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Темно-каштановые предгорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Черноземы предгорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Горные черноземы низкогорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Коричневые почвы низкогорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Горно-лесные среднегорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Горно-степные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "горно-луговые"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "горно-тундровые высокогорий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Торфяно-болотные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Лугово-болотные"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Болотно-луговые"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Аллювиально-луговые"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Солончаки в понижениях"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сероземы обыкновенные"
+    },
+    {
+      "category": "DATA",
+      "surface": "почвенной карты Казахстана масштаба 1:5 ООО ООО"
+    },
+    {
+      "category": "DATA",
+      "surface": "Карты земельных ресурсов Казахстана масштаба 1: 7 500 ООО"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "супески"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сероземы светлые"
+    }
+  ]
+}

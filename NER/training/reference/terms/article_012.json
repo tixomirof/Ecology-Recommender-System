@@ -1,0 +1,113 @@
+{
+  "article_id": "article_012",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "гидрологические методы аналогии"
+    },
+    {
+      "category": "METHOD",
+      "surface": "анализ тренда исторического стока"
+    },
+    {
+      "category": "METHOD",
+      "surface": "анализ совмещенных разностных интегральных кривых бытового и естественного стока"
+    },
+    {
+      "category": "METHOD",
+      "surface": "сравнение кривых обеспеченности величин стока"
+    },
+    {
+      "category": "METHOD",
+      "surface": "восстановления естественного стока"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Или"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Шарын - уроч. Сарытогай"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Шилик - с. Малыбай"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Коргас - с. Баскунчи"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Осек с. Талды"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Есик - г. Есик"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Каскелен -г. Каскелен"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Текес - Qiafuqihai"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "р. Ках - Tuohai"
+    },
+    {
+      "category": "DATA",
+      "surface": "данным наблюдений на гидрологических постах, расположенных на территории Казахстана и на территории Китая"
+    },
+    {
+      "category": "DATA",
+      "surface": "непрерывные ряды значений годового стока р. Или за период 1954...2011 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1954.1986 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1987.2011 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1929.1986 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1961.1990 гг."
+    },
+    {
+      "category": "METRIC",
+      "surface": "Средний многолетний сток"
+    },
+    {
+      "category": "METRIC",
+      "surface": "коэффициент корреляции"
+    },
+    {
+      "category": "METRIC",
+      "surface": "коэффициент вариации"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Площадь оледенения"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Расход воды"
+    },
+    {
+      "category": "METRIC",
+      "surface": "температуры воздуха"
+    },
+    {
+      "category": "METRIC",
+      "surface": "атмосферных осадков"
+    }
+  ]
+}

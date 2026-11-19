@@ -1,0 +1,89 @@
+{
+  "article_id": "article_007",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "микробных комплексов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "метана"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "диоксида углерода"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "криогенных почвах лиственничников Центральной Эвенкии"
+    },
+    {
+      "category": "METHOD",
+      "surface": "модельный эксперимент по искусственному нагреванию почвы"
+    },
+    {
+      "category": "DATA",
+      "surface": "3 подготовленных площадки (5х5 м), состоящих из 3 вариантов: 1) ненарушенная почва (Контроль 1); 2) нарушенная закладкой кабеля почва - Нагревание (эксперимент); 3) контроль нарушения напочвенного покрова (Контроль п)"
+    },
+    {
+      "category": "METRIC",
+      "surface": "концентраций CO 2 и CH4"
+    },
+    {
+      "category": "METHOD",
+      "surface": "газоанализатора Li-Cor 6200"
+    },
+    {
+      "category": "METHOD",
+      "surface": "методом газовой хроматографии"
+    },
+    {
+      "category": "METHOD",
+      "surface": "методом субстрат-индуцированного дыхания"
+    },
+    {
+      "category": "METRIC",
+      "surface": "базальное дыхание"
+    },
+    {
+      "category": "METRIC",
+      "surface": "микробную биомассу"
+    },
+    {
+      "category": "METRIC",
+      "surface": "метаболический коэффициент"
+    },
+    {
+      "category": "METHOD",
+      "surface": "агрохимический и микробиологический анализ почвы"
+    },
+    {
+      "category": "DATA",
+      "surface": "два экспериментальных участка (№1 и №2), заложенных в 2011 г."
+    },
+    {
+      "category": "METRIC",
+      "surface": "рН"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "аммонификаторы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "прототрофы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "олиготрофы"
+    },
+    {
+      "category": "DATA",
+      "surface": "третий год (2013)"
+    },
+    {
+      "category": "METRIC",
+      "surface": "концентрации растворимого органического вещества"
+    }
+  ]
+}

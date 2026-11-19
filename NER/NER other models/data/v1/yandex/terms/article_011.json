@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_011\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"ансамбль из 25 моделей общей циркуляции атмосферы и океана (МОЦАО)\"}, {\"category\": \"METHOD\", \"surface\": \"региональная климатическая модель\"}, {\"category\": \"OBJECT\", \"surface\": \"водохранилища ГЭС Волжско-Камского каскада\"}, {\"category\": \"OBJECT\", \"surface\": \"Саяно-Шушенская ГЭС\"}, {\"category\": \"OBJECT\", \"surface\": \"Зейская ГЭС\"}, {\"category\": \"OBJECT\", \"surface\": \"Бурейская ГЭС\"}, {\"category\": \"DATA\", \"surface\": \"данные наблюдений за 1966-2010 гг.\"}, {\"category\": \"DATA\", \"surface\": \"прогнозные оценки изменений количества осадков\"}, {\"category\": \"DATA\", \"surface\": \"межмодельные стандартные отклонения\"}, {\"category\": \"METRIC\", \"surface\": \"температура воздуха\"}, {\"category\": \"METRIC\", \"surface\": \"суммы осадков\"}, {\"category\": \"METRIC\", \"surface\": \"слой стока\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "7115",
+      "completionTokens": "235",
+      "totalTokens": "7350",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

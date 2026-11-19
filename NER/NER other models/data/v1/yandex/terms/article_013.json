@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_013\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"биохимический мониторинг\"}, {\"category\": \"METHOD\", \"surface\": \"отбор проб воды для биохимических анализов\"}, {\"category\": \"METHOD\", \"surface\": \"фильтрация\"}, {\"category\": \"METHOD\", \"surface\": \"метод высокотемпературного каталитического сожжения\"}, {\"category\": \"METHOD\", \"surface\": \"измерение активностей ферментов ЭТС, щелочной фосфатазы и протеазы\"}, {\"category\": \"OBJECT\", \"surface\": \"арктические моря России\"}, {\"category\": \"OBJECT\", \"surface\": \"органическое вещество (ОВ)\"}, {\"category\": \"OBJECT\", \"surface\": \"растворённое органическое вещество (РОВ)\"}, {\"category\": \"OBJECT\", \"surface\": \"взвешенное органическое вещество (ВОВ)\"}, {\"category\": \"OBJECT\", \"surface\": \"биогенные компоненты ОВ (белки, углеводы, липиды)\"}, {\"category\": \"DATA\", \"surface\": \"биохимические данные, полученные в ходе экспедиционных исследований на НИС «Иван Петров», НЭС «Академик Фёдоров», ГС «Сергей Кравков», НИС «Фритьоф Нансен», НИС «Профессор Молчанов»\"}, {\"category\": \"DATA\", \"surface\": \"концентрации растворённого и взвешенного Сорг\"}, {\"category\": \"DATA\", \"surface\": \"активности ферментов\"}, {\"category\": \"METRIC\", \"surface\": \"концентрация растворённого Сорг\"}, {\"category\": \"METRIC\", \"surface\": \"концентрация взвешенного Сорг\"}, {\"category\": \"METRIC\", \"surface\": \"активность ферментов ЭТС\"}, {\"category\": \"METRIC\", \"surface\": \"активность щелочной фосфатазы\"}, {\"category\": \"METRIC\", \"surface\": \"активность протеазы\"}, {\"category\": \"METRIC\", \"surface\": \"скорость окисления ОВ\"}, {\"category\": \"METRIC\", \"surface\": \"скорость регенерации фосфатов\"}, {\"category\": \"METRIC\", \"surface\": \"скорость регенерации азота\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "17110",
+      "completionTokens": "440",
+      "totalTokens": "17550",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

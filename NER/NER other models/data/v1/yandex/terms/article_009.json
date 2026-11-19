@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_009\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"коррелограмма\"}, {\"category\": \"METHOD\", \"surface\": \"построена математическая модель урожайности зерновых на основе уравнений тренда и регрессии\"}, {\"category\": \"OBJECT\", \"surface\": \"природно-климатические факторы\"}, {\"category\": \"OBJECT\", \"surface\": \"зерновые культуры\"}, {\"category\": \"DATA\", \"surface\": \"анализ урожайности зерновых культур в Удмуртии за столетний период, с 1913 по 2013 гг.\"}, {\"category\": \"DATA\", \"surface\": \"посевные площади сельскохозяйственных культур (тыс. га)\"}, {\"category\": \"METRIC\", \"surface\": \"урожайность сельскохозяйственных культур\"}, {\"category\": \"METRIC\", \"surface\": \"сумма осадков в мае-июне\"}, {\"category\": \"METRIC\", \"surface\": \"среднемесячная температура в апреле-мае\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "7023",
+      "completionTokens": "208",
+      "totalTokens": "7231",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

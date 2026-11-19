@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_023\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"анализ ужесточения требований Комитета по защите морской среды Международной морской организации (ИМО)\"}, {\"category\": \"METHOD\", \"surface\": \"оценка выбросов парниковых газов\"}, {\"category\": \"METHOD\", \"surface\": \"сравнение выбросов различных видов топлива\"}, {\"category\": \"OBJECT\", \"surface\": \"газомоторное топливо\"}, {\"category\": \"OBJECT\", \"surface\": \"судовые энергетические установки\"}, {\"category\": \"OBJECT\", \"surface\": \"выхлопные газы\"}, {\"category\": \"DATA\", \"surface\": \"нормы выбросов с отработавшими газами судовых дизелей\"}, {\"category\": \"DATA\", \"surface\": \"доля выбросов парниковых газов в международном судоходстве\"}, {\"category\": \"METRIC\", \"surface\": \"содержание оксидов серы (SO), азота (NO) и твёрдых частиц в выхлопных газах\"}, {\"category\": \"METRIC\", \"surface\": \"выбросы углекислого газа с судов\"}, {\"category\": \"METRIC\", \"surface\": \"конструктивный коэффициент энергетической эффективности\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "7914",
+      "completionTokens": "236",
+      "totalTokens": "8150",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

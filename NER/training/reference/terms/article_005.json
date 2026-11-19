@@ -1,0 +1,77 @@
+{
+  "article_id": "article_005",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "углерода"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Республика Алтай"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "горно-лесные экосистемы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "лесостепных экосистем"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "горные тундры"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "горно-степные и остепненные экосистемы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "болота и заболоченные ландшафты"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Запасы углерода в почве пересчитывались от запасов гумуса с коэффициентом 1,15"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Среднегодовой сток углерода"
+    },
+    {
+      "category": "DATA",
+      "surface": "данные государственного лесного реестра по РА на начало 2014 г."
+    },
+    {
+      "category": "METRIC",
+      "surface": "Средний запас углерода"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Общие запасы углерода"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Депонирование углерода"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Годовая эмиссия"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Эмиссия СО2-экв."
+    },
+    {
+      "category": "METHOD",
+      "surface": "рекогносцировочная оценка масштабов прогрессирующего процесса облесения"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "неиспользуемых в республике сельхозземель"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Площадь облесения"
+    }
+  ]
+}

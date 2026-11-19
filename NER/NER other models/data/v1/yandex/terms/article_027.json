@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_027\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"математическое моделирование\"}, {\"category\": \"OBJECT\", \"surface\": \"эколого-экономическое и энергетическое воздействие на окружающую среду\"}, {\"category\": \"DATA\", \"surface\": \"выбросы парниковых газов в Центральной Азии\"}, {\"category\": \"METRIC\", \"surface\": \"экоэнергоэффективность\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "31204",
+      "completionTokens": "90",
+      "totalTokens": "31294",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

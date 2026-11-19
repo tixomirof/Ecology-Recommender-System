@@ -1,0 +1,89 @@
+{
+  "article_id": "article_019",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "совместной моделью атмосферы (МОЦА ECHAM5) и океана (термодинамическая модель верхнего перемешанного 50-метрового слоя)"
+    },
+    {
+      "category": "METHOD",
+      "surface": "контрольный эксперимент CNTRL"
+    },
+    {
+      "category": "METHOD",
+      "surface": "эксперимент ATLICE х 2"
+    },
+    {
+      "category": "METHOD",
+      "surface": "эксперимент ATLICE с дополнительным потоком тепла только в секторе 70° з. д. - 80° в. д., 40 - 90° с. ш."
+    },
+    {
+      "category": "METHOD",
+      "surface": "эксперимент ATL с дополнительным потоком тепла только в Атлантике"
+    },
+    {
+      "category": "METHOD",
+      "surface": "эксперимент ICE с дополнительным потоком тепла только в Арктике"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Атлантическое долгопериодное колебание"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Северной Атлантике"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "атлантическом секторе Арктики"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "глобальный климат"
+    },
+    {
+      "category": "DATA",
+      "surface": "данные реанализа NCEP"
+    },
+    {
+      "category": "DATA",
+      "surface": "AMIP-II"
+    },
+    {
+      "category": "DATA",
+      "surface": "CRUTEM3"
+    },
+    {
+      "category": "DATA",
+      "surface": "GISS"
+    },
+    {
+      "category": "DATA",
+      "surface": "ансамблю глобальных моделей климата CMIP3"
+    },
+    {
+      "category": "DATA",
+      "surface": "100 модельных лет"
+    },
+    {
+      "category": "DATA",
+      "surface": "1978 -2007 гг."
+    },
+    {
+      "category": "METRIC",
+      "surface": "приповерхностной температуры"
+    },
+    {
+      "category": "METRIC",
+      "surface": "температуры поверхности океана"
+    },
+    {
+      "category": "METRIC",
+      "surface": "аномальные потоки турбулентного тепла"
+    },
+    {
+      "category": "METRIC",
+      "surface": "концентрации морского льда"
+    }
+  ]
+}

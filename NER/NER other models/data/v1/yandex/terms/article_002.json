@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_002\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"методы дендрохронологии и дендроклиматологии\"}, {\"category\": \"METHOD\", \"surface\": \"программа MS Excel 2000\"}, {\"category\": \"METHOD\", \"surface\": \"методические подходы Н.А. Плохинского\"}, {\"category\": \"OBJECT\", \"surface\": \"радиальный прирост сосны обыкновенной\"}, {\"category\": \"OBJECT\", \"surface\": \"климатические условия в период вегетации\"}, {\"category\": \"DATA\", \"surface\": \"среднегодовая температура 2,7°С\"}, {\"category\": \"DATA\", \"surface\": \"начало вегетации в последнюю декаду апреля\"}, {\"category\": \"DATA\", \"surface\": \"длительность периода с температурой выше 10°С 110—120 дней\"}, {\"category\": \"DATA\", \"surface\": \"сбор материала на семи пробных площадях\"}, {\"category\": \"DATA\", \"surface\": \"моделирование деревьев по пять с каждой пробной площади\"}, {\"category\": \"DATA\", \"surface\": \"многолетняя динамика суммы среднемесячной температуры и осадков\"}, {\"category\": \"METRIC\", \"surface\": \"температура воздуха\"}, {\"category\": \"METRIC\", \"surface\": \"количество осадков\"}, {\"category\": \"METRIC\", \"surface\": \"радиальный прирост древесины\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "3297",
+      "completionTokens": "292",
+      "totalTokens": "3589",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

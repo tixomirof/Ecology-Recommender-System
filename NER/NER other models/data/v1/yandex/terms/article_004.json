@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_004\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"математическая ресурсосберегающая модель режима орошения люцерны\"}, {\"category\": \"OBJECT\", \"surface\": \"режим орошения люцерны\"}, {\"category\": \"DATA\", \"surface\": \"результаты моделирования режима орошения люцерны по четырем вариантам с разными заданными граничным условиями влажности почвы\"}, {\"category\": \"METRIC\", \"surface\": \"влагозапасы расчетного слоя почвы при наименьшей влагоемкости\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "9289",
+      "completionTokens": "118",
+      "totalTokens": "9407",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

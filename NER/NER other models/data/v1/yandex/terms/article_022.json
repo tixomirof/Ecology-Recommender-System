@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_022\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"программно-вычислительный комплекс «Корректива»\"}, {\"category\": \"METHOD\", \"surface\": \"геоинформационная система SAGA\"}, {\"category\": \"METHOD\", \"surface\": \"методы комбинаторного моделирования\"}, {\"category\": \"OBJECT\", \"surface\": \"топливно-энергетический комплекс Вьетнама\"}, {\"category\": \"DATA\", \"surface\": \"исходные данные для первого модуля «Коррективы» вводятся в электронных таблицах Microsoft Excel\"}, {\"category\": \"METRIC\", \"surface\": \"выбросы парниковых газов\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "8863",
+      "completionTokens": "139",
+      "totalTokens": "9002",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

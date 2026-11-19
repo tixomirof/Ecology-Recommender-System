@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_020\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"дисперсионный анализ\"}, {\"category\": \"METHOD\", \"surface\": \"система анализа изображений (Image System Analyser)\"}, {\"category\": \"METHOD\", \"surface\": \"методы дендроклиматологии\"}, {\"category\": \"OBJECT\", \"surface\": \"устьичный аппарат древесных растений\"}, {\"category\": \"OBJECT\", \"surface\": \"ксилема древесных растений\"}, {\"category\": \"OBJECT\", \"surface\": \"древесные растения\"}, {\"category\": \"DATA\", \"surface\": \"метеорологические данные\"}, {\"category\": \"DATA\", \"surface\": \"биометрические показатели устьиц\"}, {\"category\": \"DATA\", \"surface\": \"площадь проводящих сосудов в ксилеме\"}, {\"category\": \"METRIC\", \"surface\": \"плотность устьиц\"}, {\"category\": \"METRIC\", \"surface\": \"длина устьиц\"}, {\"category\": \"METRIC\", \"surface\": \"ширина устьиц\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "6500",
+      "completionTokens": "225",
+      "totalTokens": "6725",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

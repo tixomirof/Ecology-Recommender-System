@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_012\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"анализ тренда исторического стока\"}, {\"category\": \"METHOD\", \"surface\": \"анализ совмещенных разностных интегральных кривых бытового и естественного стока\"}, {\"category\": \"METHOD\", \"surface\": \"сравнение кривых обеспеченности величин стока за два периода: базовый и современный\"}, {\"category\": \"OBJECT\", \"surface\": \"сток р. Или и её притоков\"}, {\"category\": \"OBJECT\", \"surface\": \"бассейн р. Или\"}, {\"category\": \"DATA\", \"surface\": \"данные наблюдений на гидрологических постах в бассейне р. Или с периодом наблюдений более 50 лет\"}, {\"category\": \"DATA\", \"surface\": \"непрерывные ряды значений годового стока р. Или за период 1954...2011 гг.\"}, {\"category\": \"METRIC\", \"surface\": \"коэффициент тренда исторического стока\"}, {\"category\": \"METRIC\", \"surface\": \"сумма пяти рек (Каратал, Коксу, Шарын, Шилик и Тентек)\"}, {\"category\": \"METRIC\", \"surface\": \"естественный годовой сток р. Или - с. Ямату, Q м/с\"}, {\"category\": \"METRIC\", \"surface\": \"суммарный сток 5-ти рек (Каратал, Коксу, Тентек, Шарын, Шилик)\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "6996",
+      "completionTokens": "300",
+      "totalTokens": "7296",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

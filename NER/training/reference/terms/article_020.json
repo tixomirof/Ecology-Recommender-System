@@ -1,0 +1,117 @@
+{
+  "article_id": "article_020",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "факторными планами с блоками"
+    },
+    {
+      "category": "METHOD",
+      "surface": "смешанных моделей"
+    },
+    {
+      "category": "METHOD",
+      "surface": "удаление возрастного тренда"
+    },
+    {
+      "category": "METHOD",
+      "surface": "анализ корреляционных связей и функций отклика"
+    },
+    {
+      "category": "METHOD",
+      "surface": "система анализа изображений"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Дисперсионный анализ"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "устьичного аппарата"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ксилемы"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "дуб монгольский"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "дуб черешчатый"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "вяз приземистый"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "барбарис амурский"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "ива корзиночная"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "липа мелколистная"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сосна обыкновенная"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "кедр сибирский"
+    },
+    {
+      "category": "DATA",
+      "surface": "Метеорологические данные"
+    },
+    {
+      "category": "DATA",
+      "surface": "Среднесибирском управлении по гидрометеорологии и мониторингу окружающей среды"
+    },
+    {
+      "category": "DATA",
+      "surface": "два режима увлажнения почвы"
+    },
+    {
+      "category": "DATA",
+      "surface": "со II декады мая до I декады июня"
+    },
+    {
+      "category": "METRIC",
+      "surface": "площади сосудов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "площади ксилемы"
+    },
+    {
+      "category": "METRIC",
+      "surface": "длина устьиц"
+    },
+    {
+      "category": "METRIC",
+      "surface": "ширина устьиц"
+    },
+    {
+      "category": "METRIC",
+      "surface": "плотность устьиц"
+    },
+    {
+      "category": "METRIC",
+      "surface": "массы корней и стволика"
+    },
+    {
+      "category": "METRIC",
+      "surface": "влажность почвы"
+    },
+    {
+      "category": "METRIC",
+      "surface": "интенсивность освещения"
+    }
+  ]
+}

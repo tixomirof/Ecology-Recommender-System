@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_008\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"анализ концептуальных документов ООН по окружающей среде и развитию\"}, {\"category\": \"OBJECT\", \"surface\": \"ресурсный потенциал российской Арктики\"}, {\"category\": \"DATA\", \"surface\": \"экономические и исторические примеры\"}, {\"category\": \"METRIC\", \"surface\": \"устойчивость развития арктических зон России\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "6974",
+      "completionTokens": "88",
+      "totalTokens": "7062",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

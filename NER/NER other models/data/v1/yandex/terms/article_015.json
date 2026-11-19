@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_015\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"режимные наблюдения за уровнем и химическим составом надмерзлотных вод\"}, {\"category\": \"METHOD\", \"surface\": \"бурение скважин\"}, {\"category\": \"METHOD\", \"surface\": \"геотермические и гидрогеологические наблюдения\"}, {\"category\": \"OBJECT\", \"surface\": \"надмерзлотные воды\"}, {\"category\": \"OBJECT\", \"surface\": \"слой сезонного протаивания грунтов\"}, {\"category\": \"OBJECT\", \"surface\": \"стационар «Туймаада»\"}, {\"category\": \"DATA\", \"surface\": \"режимные наблюдения за уровнем и химическим составом надмерзлотных вод деятельного слоя проводились в 1993-2001 гг.\"}, {\"category\": \"DATA\", \"surface\": \"геотермические наблюдения проводятся с периодичностью 1 раз в 1-2 месяца\"}, {\"category\": \"DATA\", \"surface\": \"анализ геотермических данных\"}, {\"category\": \"METRIC\", \"surface\": \"глубина сезонного протаивания грунтов\"}, {\"category\": \"METRIC\", \"surface\": \"скорость промерзания-оттаивания грунтов\"}, {\"category\": \"METRIC\", \"surface\": \"температура грунтов\"}, {\"category\": \"METRIC\", \"surface\": \"мощность сезонноталого слоя\"}, {\"category\": \"METRIC\", \"surface\": \"концентрация растворимых солей по разрезу\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "4978",
+      "completionTokens": "306",
+      "totalTokens": "5284",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

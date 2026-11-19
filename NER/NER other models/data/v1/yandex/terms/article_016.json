@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_016\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"анализ многолетних метеорологических характеристик\"}, {\"category\": \"OBJECT\", \"surface\": \"бассейн Нижней Волги\"}, {\"category\": \"DATA\", \"surface\": \"суточные данные метеостанций Росгидромета за период с момента их открытия по 2012 г.\"}, {\"category\": \"METRIC\", \"surface\": \"средние, максимальные и минимальные температуры воздуха и суммы осадков по сезонам и годам\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "22186",
+      "completionTokens": "112",
+      "totalTokens": "22298",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

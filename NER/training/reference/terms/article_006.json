@@ -1,0 +1,97 @@
+{
+  "article_id": "article_006",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "метод расчета углеродного баланса России"
+    },
+    {
+      "category": "DATA",
+      "surface": "за период с 1990 по 2010 г."
+    },
+    {
+      "category": "OBJECT",
+      "surface": "углекислого газа"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "океан"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "индустриальные выбросы"
+    },
+    {
+      "category": "DATA",
+      "surface": "Национального доклада РФ о кадастре"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Леса России"
+    },
+    {
+      "category": "METRIC",
+      "surface": "чистая экосистемная продукция"
+    },
+    {
+      "category": "METRIC",
+      "surface": "чистая первичная продукция биома"
+    },
+    {
+      "category": "METRIC",
+      "surface": "гетеротрофное дыхание"
+    },
+    {
+      "category": "METRIC",
+      "surface": "запас углерода живой и мертвой фитомассы"
+    },
+    {
+      "category": "METRIC",
+      "surface": "средний возраст древостоев биома"
+    },
+    {
+      "category": "DATA",
+      "surface": "информации ГУЛФ (Государственного учета лесного фонда) и ГЛР"
+    },
+    {
+      "category": "METRIC",
+      "surface": "чистая биомная продукция"
+    },
+    {
+      "category": "DATA",
+      "surface": "экспорт древесины, который оцениваем в нашем расчете в размере 20%"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Нелесные биомы"
+    },
+    {
+      "category": "DATA",
+      "surface": "Данные Росземкадастра на 01.01.2003 г."
+    },
+    {
+      "category": "METRIC",
+      "surface": "обеспеченности жителя страны углеродо-поглощающими ресурсами"
+    },
+    {
+      "category": "DATA",
+      "surface": "рыночной цене (6,5 долл./тС)"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Расчет бюджета леса по чистому ежегодному приросту запасов стволовой древесины"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Методика ЦЭПЛ"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "управляемых лесов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "резервных лесов"
+    }
+  ]
+}

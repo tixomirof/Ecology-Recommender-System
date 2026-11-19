@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_001\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"стандартные методы составления геоботанических описаний\"}, {\"category\": \"METHOD\", \"surface\": \"ежегодные учёты млекопитающих\"}, {\"category\": \"OBJECT\", \"surface\": \"виды растений и животных южного происхождения\"}, {\"category\": \"OBJECT\", \"surface\": \"среднетаёжные экосистемы юга Архангельской области\"}, {\"category\": \"DATA\", \"surface\": \"более 600 геоботанических описаний\"}, {\"category\": \"DATA\", \"surface\": \"ежегодный объём учётов составляет от 200 до 500 ловушко-суток\"}, {\"category\": \"METRIC\", \"surface\": \"коэффициент Коула\"}, {\"category\": \"METRIC\", \"surface\": \"постоянство видов в составе растительных сообществ территории\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "10038",
+      "completionTokens": "183",
+      "totalTokens": "10221",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

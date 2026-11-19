@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_024\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"наилучшие доступные технологии\"}, {\"category\": \"OBJECT\", \"surface\": \"выбросы парниковых газов\"}, {\"category\": \"DATA\", \"surface\": \"потенциал эмиссии парниковых газов по ОАО «Газпром» за 2010 г. составил более 137 млн т СО2-эквивалента\"}, {\"category\": \"METRIC\", \"surface\": \"величина выбросов парниковых газов (по СО2-эквиваленту)\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "4655",
+      "completionTokens": "123",
+      "totalTokens": "4778",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

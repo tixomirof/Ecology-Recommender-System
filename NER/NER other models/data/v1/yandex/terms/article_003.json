@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_003\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"расчёт энергетического потенциала низкопотенциального тепла сточных вод\"}, {\"category\": \"OBJECT\", \"surface\": \"сточные воды населённых мест\"}, {\"category\": \"DATA\", \"surface\": \"объём СВ, млн. т/год 28578,2\"}, {\"category\": \"METRIC\", \"surface\": \"энергетический потенциал тепла сточных вод\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "4132",
+      "completionTokens": "101",
+      "totalTokens": "4233",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

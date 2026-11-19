@@ -1,0 +1,65 @@
+{
+  "article_id": "article_030",
+  "annotations": [
+    {
+      "category": "OBJECT",
+      "surface": "угля"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "парниковых газов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "энергоемкость ВВП"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Секторальный анализ удельного вклада отраслей промышленности в валовые выбросы парниковых газов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "подземная газификация угля"
+    },
+    {
+      "category": "METRIC",
+      "surface": "теплового КПД"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сверхкритических и ультрасверх-критических технологий"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Сжигание угля в кипящем слое"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Системы улавливания после сжигания"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Системы улавливания до сжигания"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Системы сжигания угля в чистом кислороде с последующей очисткой дымовых газов и утилизацией углекислого газа"
+    },
+    {
+      "category": "METRIC",
+      "surface": "энергетических затрат"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "угольной энергетике России"
+    },
+    {
+      "category": "METRIC",
+      "surface": "производительности электроэнергии"
+    },
+    {
+      "category": "METRIC",
+      "surface": "выбросов СО2"
+    }
+  ]
+}

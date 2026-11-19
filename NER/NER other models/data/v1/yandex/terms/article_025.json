@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_025\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"методология выбора НДТ с учётом экономических затрат, экологических результатов и экологических воздействий в жизненном цикле биогазовых установок\"}, {\"category\": \"OBJECT\", \"surface\": \"биогазовые установки\"}, {\"category\": \"DATA\", \"surface\": \"технические характеристики биогазовых установок для утилизации отходов пивоваренной отрасли (пивной дробины) и сельскохозяйственных отходов\"}, {\"category\": \"METRIC\", \"surface\": \"эколого-экономические критерии\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "8709",
+      "completionTokens": "118",
+      "totalTokens": "8827",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

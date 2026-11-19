@@ -1,0 +1,97 @@
+{
+  "article_id": "article_011",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "ансамбля из 25 моделей общей циркуляции атмосферы и океана"
+    },
+    {
+      "category": "METHOD",
+      "surface": "региональной климатической модели с разрешением 25x25 км"
+    },
+    {
+      "category": "METHOD",
+      "surface": "Осреднение величин изменений температуры воздуха, осадков и слоя стока"
+    },
+    {
+      "category": "METHOD",
+      "surface": "методом кригинга"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "водосборах водохранилищ крупных ГЭС России"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Волжско-Камский каскад"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Саяно-Шушенская ГЭС"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Бурейская ГЭС"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "Зейская ГЭС"
+    },
+    {
+      "category": "DATA",
+      "surface": "данных наблюдений за 1966-2010 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1960 - 2012 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1966-2012 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "1980-1999 гг."
+    },
+    {
+      "category": "DATA",
+      "surface": "ЯСР 4.5 (вариант слабого потепления)"
+    },
+    {
+      "category": "DATA",
+      "surface": "ЯСР 8.5 (вариант сильного потепления)"
+    },
+    {
+      "category": "METRIC",
+      "surface": "температуры воздуха"
+    },
+    {
+      "category": "METRIC",
+      "surface": "сумм осадков"
+    },
+    {
+      "category": "METRIC",
+      "surface": "слоя стока"
+    },
+    {
+      "category": "METRIC",
+      "surface": "межмодельные стандартные отклонения"
+    },
+    {
+      "category": "METRIC",
+      "surface": "повторяемость интенсивных осадков"
+    },
+    {
+      "category": "METRIC",
+      "surface": "максимальная за год продолжительность сухих периодов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "годового объема стока"
+    },
+    {
+      "category": "METRIC",
+      "surface": "слоя стока редкой обеспеченности"
+    }
+  ]
+}

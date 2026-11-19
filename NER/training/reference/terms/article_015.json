@@ -1,0 +1,77 @@
+{
+  "article_id": "article_015",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "Геотермические и гидрогеологические наблюдения"
+    },
+    {
+      "category": "METHOD",
+      "surface": "химических анализов"
+    },
+    {
+      "category": "METHOD",
+      "surface": "бурения скважин"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "стационара «Туймаада»"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "надмерзлотных вод"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "сезонноталого слоя"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "водоносного перезимка"
+    },
+    {
+      "category": "DATA",
+      "surface": "три скважины по профилю на разных элементах рельефа"
+    },
+    {
+      "category": "DATA",
+      "surface": "с периодичностью 1 раз в 1-2 месяца"
+    },
+    {
+      "category": "DATA",
+      "surface": "с 2011 по 2014 г."
+    },
+    {
+      "category": "METRIC",
+      "surface": "температура воздуха"
+    },
+    {
+      "category": "METRIC",
+      "surface": "глубина сезонного протаивания грунтов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "температура грунтов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "засоленности грунтов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "минерализации надмерзлотных вод"
+    },
+    {
+      "category": "METRIC",
+      "surface": "глубины залегания уровня подземных вод"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Криогенный гидростатический напор"
+    },
+    {
+      "category": "METRIC",
+      "surface": "Концентрация хлоридов натрия и магния"
+    }
+  ]
+}

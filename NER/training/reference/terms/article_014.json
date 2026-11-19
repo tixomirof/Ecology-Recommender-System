@@ -1,0 +1,41 @@
+{
+  "article_id": "article_014",
+  "annotations": [
+    {
+      "category": "METHOD",
+      "surface": "дендрохронологиче-ских методов и подходов"
+    },
+    {
+      "category": "METHOD",
+      "surface": "первичного обследования образцов"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "дельта р. Лены"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "плавника и погребенной древесины"
+    },
+    {
+      "category": "OBJECT",
+      "surface": "лиственницы"
+    },
+    {
+      "category": "DATA",
+      "surface": "материалов экспедиционных работ 2013-2014 гг."
+    },
+    {
+      "category": "METRIC",
+      "surface": "число годичных колец"
+    },
+    {
+      "category": "METRIC",
+      "surface": "диаметрами стволов"
+    },
+    {
+      "category": "METRIC",
+      "surface": "содержание древесины"
+    }
+  ]
+}

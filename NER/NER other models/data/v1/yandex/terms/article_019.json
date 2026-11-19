@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_019\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"моделирование воздействия АДК на глобальный климат\"}, {\"category\": \"METHOD\", \"surface\": \"численный эксперимент с климатической моделью\"}, {\"category\": \"METHOD\", \"surface\": \"совместная модель общей циркуляции атмосферы и верхнего перемешанного слоя океана\"}, {\"category\": \"OBJECT\", \"surface\": \"система океан — атмосфера в Северной Атлантике и Арктике\"}, {\"category\": \"OBJECT\", \"surface\": \"аномальные величины потоков тепла из океана в атмосферу\"}, {\"category\": \"DATA\", \"surface\": \"среднегодовая приповерхностная температура атмосферы (ПТА) Северного полушария выросла приблизительно на 1°С с начала XX в.\"}, {\"category\": \"DATA\", \"surface\": \"результаты численных экспериментов с ансамблем климатических моделей CMIP3\"}, {\"category\": \"DATA\", \"surface\": \"данные наблюдений CRUTEM3\"}, {\"category\": \"METRIC\", \"surface\": \"приповерхностная температура\"}, {\"category\": \"METRIC\", \"surface\": \"площадь арктических морских льдов\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "10911",
+      "completionTokens": "236",
+      "totalTokens": "11147",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}

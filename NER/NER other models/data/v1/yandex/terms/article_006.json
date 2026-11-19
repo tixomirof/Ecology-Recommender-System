@@ -1,0 +1,22 @@
+{
+  "result": {
+    "alternatives": [
+      {
+        "message": {
+          "role": "assistant",
+          "text": "{\"article_id\": \"article_006\", \"annotations\": [{\"category\": \"METHOD\", \"surface\": \"метод расчёта углеродного баланса\"}, {\"category\": \"OBJECT\", \"surface\": \"углеродный баланс России\"}, {\"category\": \"DATA\", \"surface\": \"за период с 1990 по 2010 г. поглощение углекислого газа биотой суши РФ и океаном превышало выбросы с территории РФ на 6,6 ГтС\"}, {\"category\": \"METRIC\", \"surface\": \"поглощение углекислого газа\"}]}"
+        },
+        "status": "ALTERNATIVE_STATUS_FINAL"
+      }
+    ],
+    "usage": {
+      "inputTextTokens": "11682",
+      "completionTokens": "118",
+      "totalTokens": "11800",
+      "completionTokensDetails": {
+        "reasoningTokens": "0"
+      }
+    },
+    "modelVersion": "09.02.2025"
+  }
+}
