@@ -4,4 +4,5 @@
 - [astra_reference_30.jsonl](astra_reference_30.jsonl) — рабочая сравнительная разметка Astra после правок. Одна строка на статью, оба блока объединены. Координат в разметке нет.
 - [reference](reference/README.md) — исходные JSON из архива правленой Astra.
 - [annotation_evaluator.py](annotation_evaluator.py) — копия [evaluator из astra-NER](../astra-NER/annotation_evaluator.py), версия 1.2.0.
-- [HTML с результатами](../NER%20other%20models/ner_comparison_report.html) и [команда сборки](../NER%20other%20models/README.md).
+- [HTML с результатами](../NER-LLM-experiments/ner_comparison_report.html) и [команда сборки](../NER-LLM-experiments/README.md).
+- [Сравнение пяти специализированных моделей с двумя LLM по четырём категориям](../NER-models-experiments/README.md).
