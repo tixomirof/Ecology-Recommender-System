@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-663",
+  "object": "chat.completion",
+  "created": 1795678189,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_019\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"численных экспериментов с совместной моделью общей циркуляции атмосферы и верхнего перемешанного слоя океана\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"модели общей циркуляции атмосферы (МОЦА)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"реанализа NCEP\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"МОЦА ECHAM5\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"модели общей циркуляции атмосферы и океана МОЦАО ECHAM5/MPI - OM\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"совместной моделью атмосферы (МОЦА ECHAM5) и океана (термодинамическая модель верхнего перемешанного 50-метрового слоя)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"естественной долгопериодной изменчивости в Северной Атлантике\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"системе океан - атмосфера в Северной Атлантике и Арктике\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Атлантическое долгопериодное колебание (АДК)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"атлантическом секторе Арктики\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Баренцевом море\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"глобальный климат\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"аномальных величин потоков тепла из океана в атмосферу\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"исторических данных для ТПО и концентрации морского льда\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данных наблюдений за период 1978 -2007 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данных наблюдений GISS\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"ансамблю глобальных моделей климата CMIP3\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"климатологических данных (соответствующих современному климату) для ТПО и морского льда AMIP-II\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"приповерхностной температуры атмосферы (ПТА)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"температуры поверхности океана (ТПО)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"потоков турбулентного тепла в атмосферу\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"площади морского льда\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"концентрации парниковых газов\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"чувствительности климата\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 12635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 862,
+    "total_tokens": 13497
+  }
+}

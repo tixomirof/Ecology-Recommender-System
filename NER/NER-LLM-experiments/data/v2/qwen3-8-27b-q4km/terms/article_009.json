@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-214",
+  "object": "chat.completion",
+  "created": 1795677589,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_009\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"зерновые культуры Удмуртии\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Удмуртская Республика\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коррелограмма\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"корреляционно-регрессионная модель\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"уравнений тренда и регрессии\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"обработки материалов метеонаблюдений\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"урожайности зерновых культур в динамике за период с 1913 по 2013 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"материалов метеонаблюдений по 8 метеостанциям Удмуртии\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"урожайность зерновых\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент автокорреляции\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"сумма осадков в мае-июне\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"среднемесячная температура в апреле-мае\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент детерминации\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"потенциальная урожайность\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 467,
+    "total_tokens": 8798
+  }
+}

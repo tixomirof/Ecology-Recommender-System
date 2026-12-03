@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-737",
+  "object": "chat.completion",
+  "created": 1795676930,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_003\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"расчёт энергетического потенциала низкопотенциального тепла сточных вод\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"расчёт объёма (V) сточных вод, перерабатываемых на очистных сооружениях и станциях аэрации, температуры СВ и остальной воды при соответствующих температурах по формуле (1)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"преобразования теплоты СВс помощью ТНУ по формуле (2)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"использование ТНУ в системе водоотведения г. Новочеркасска Ростовской области\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"ТНУ типа «грунт-вода»\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"сточные воды населенных мест\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"теплонасосным установкам (ТНУ)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"системе водоотведения г. Новочеркасска Ростовской области\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Кадамовских очистных сооружениях\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"тепло грунтов\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Объём СВ, млн. т/год\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"23 тыс. м /сут\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"124 мг/л взвешенных веществ (промстоки) и 176 мг/л (бытовые стоки)\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"БПК - 86,3 и 97,5 мг/л\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Ежегодное потребление электроэнергии составляет около 5,25 млн. кВтч\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"расход природного газа котельной на отопление и горячее водоснабжение только в отопительный сезон (180 сут) превышает 432000 м\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"958300 - часовой приход СВ, л\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"83,91- энтальпия входящей при 20 оС воды, кДж/кг\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"42,04- энтальпия выходящей при 10 оС воды, кДж/кг\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"коэффициент использования мощности ТНУ равным 0,8\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"теплота сгорания природного газа, кДж/м\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Сточные воды при температуре около +20°С летом и редко менее +8 °С зимой\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"энергетического потенциала низкопотенциального тепла сточных вод\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Валовый потенциал\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Технический потенциал\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Экономический потенциал\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"электрическая мощность\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"потребляемая при этом электрическая и тепловая энергия\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"количество теплоты\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент преобразования тепла\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"тепловой мощности\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4933,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 1140,
+    "total_tokens": 6073
+  }
+}

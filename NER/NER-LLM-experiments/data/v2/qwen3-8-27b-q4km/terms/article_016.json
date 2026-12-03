@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-926",
+  "object": "chat.completion",
+  "created": 1795677998,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_016\",\n\"annotations\": [\n{\"category\": \"METHOD\", \"surface\": \"анализа многолетних метеорологических характеристик\"},\n{\"category\": \"METHOD\", \"surface\": \"выявления достоверных трендов\"},\n{\"category\": \"METHOD\", \"surface\": \"относительного коэффициента изменений - ОКИ\"},\n{\"category\": \"METHOD\", \"surface\": \"индекса засушливости Д.А. Педя\"},\n{\"category\": \"METHOD\", \"surface\": \"модифицированный индекс засушливости Д.А. Педя\"},\n{\"category\": \"OBJECT\", \"surface\": \"бассейне Нижней Волги\"},\n{\"category\": \"OBJECT\", \"surface\": \"наземных экосистем\"},\n{\"category\": \"OBJECT\", \"surface\": \"экосистем\"},\n{\"category\": \"DATA\", \"surface\": \"суточные данные метеостанций Росгидромета\"},\n{\"category\": \"DATA\", \"surface\": \"8-ми метеостанций\"},\n{\"category\": \"DATA\", \"surface\": \"за период с момента их открытия по 2012 г.\"},\n{\"category\": \"DATA\", \"surface\": \"многолетний (от 54 до 174 лет) период\"},\n{\"category\": \"METRIC\", \"surface\": \"температуры воздуха\"},\n{\"category\": \"METRIC\", \"surface\": \"суммы осадков\"},\n{\"category\": \"METRIC\", \"surface\": \"коэффициента корреляции\"},\n{\"category\": \"METRIC\", \"surface\": \"относительного коэффициента изменений\"},\n{\"category\": \"METRIC\", \"surface\": \"индекса засушливости Педя\"}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 25406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 389,
+    "total_tokens": 25795
+  }
+}

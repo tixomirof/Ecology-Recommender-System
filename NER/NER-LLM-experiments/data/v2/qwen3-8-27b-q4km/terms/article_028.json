@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-508",
+  "object": "chat.completion",
+  "created": 1795678562,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_028\",\n\"annotations\": [\n{\"category\": \"METHOD\", \"surface\": \"электролиз воды\"},\n{\"category\": \"METHOD\", \"surface\": \"газификация угля\"},\n{\"category\": \"METHOD\", \"surface\": \"теория решения изобретательских задач\"},\n{\"category\": \"METHOD\", \"surface\": \"Power-To-Gas solution\"},\n{\"category\": \"OBJECT\", \"surface\": \"газоводородные смеси\"},\n{\"category\": \"OBJECT\", \"surface\": \"возобновляемые источники энергии\"},\n{\"category\": \"OBJECT\", \"surface\": \"традиционные системы энергообеспечения\"},\n{\"category\": \"OBJECT\", \"surface\": \"водород\"},\n{\"category\": \"OBJECT\", \"surface\": \"природный газ\"},\n{\"category\": \"OBJECT\", \"surface\": \"интегрированная глобальная энергетическая система\"},\n{\"category\": \"OBJECT\", \"surface\": \"газотранспортная система\"},\n{\"category\": \"OBJECT\", \"surface\": \"электролизеры\"},\n{\"category\": \"DATA\", \"surface\": \"International Energy Outlook\"},\n{\"category\": \"DATA\", \"surface\": \"суммарный объем глобальных выбросов СО2 превысил 28 гигатонн\"},\n{\"category\": \"DATA\", \"surface\": \"содержащий от 10 до 20% водорода\"},\n{\"category\": \"DATA\", \"surface\": \"общая длина газопроводов более 38 тыс. км\"},\n{\"category\": \"DATA\", \"surface\": \"пропускная способность ГТС: на входе/на выходе 287,7/178,5 млрд м3/год\"},\n{\"category\": \"DATA\", \"surface\": \"общая активная емкость подземных газохранилищ (ПГХ) 31 млрд м3\"},\n{\"category\": \"DATA\", \"surface\": \"средней плотностью 600-900 Вт/м2\"},\n{\"category\": \"DATA\", \"surface\": \"солнечного излучения на уровне 1300-1500 кВт-ч/(м2-год)\"},\n{\"category\": \"DATA\", \"surface\": \"60 ГВт установленной мощности УВГ\"},\n{\"category\": \"DATA\", \"surface\": \"120 млрд кВт-ч электрической энергии\"},\n{\"category\": \"DATA\", \"surface\": \"25 млрд нм3 водорода\"},\n{\"category\": \"DATA\", \"surface\": \"около 3,6 кВт-ч/нм3 Н2\"},\n{\"category\": \"DATA\", \"surface\": \"около 4,1 кВт-ч/нм3 Н2\"},\n{\"category\": \"DATA\", \"surface\": \"3,15-3,64 $/кг Н2\"},\n{\"category\": \"METRIC\", \"surface\": \"эмиссия диоксида углерода\"},\n{\"category\": \"METRIC\", \"surface\": \"концентрация диоксида углерода\"},\n{\"category\": \"METRIC\", \"surface\": \"теплота сгорания\"},\n{\"category\": \"METRIC\", \"surface\": \"коэффициент полезного действия\"},\n{\"category\": \"METRIC\", \"surface\": \"энергетическая эффективность\"},\n{\"category\": \"METRIC\", \"surface\": \"удельная потребляемая энергия электролиза\"},\n{\"category\": \"METRIC\", \"surface\": \"стоимость водорода\"},\n{\"category\": \"METRIC\", \"surface\": \"удельные капитальные затраты\"}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 19480,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 791,
+    "total_tokens": 20271
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-784",
+  "object": "chat.completion",
+  "created": 1795677740,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_012\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"гидрологические методы аналогии\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"анализ тренда исторического стока\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"анализ совмещенных разностных интегральных кривых бытового и естественного стока\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"сравнение кривых обеспеченности величин стока\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"восстановление естественного стока\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"р. Или\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"притоков р. Или\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"бассейне р. Или\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"озера Балхаш\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"горного оледенения\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данных наблюдений на гидрологических постах\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"непрерывные ряды значений годового стока р. Или за период 1954...2011 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данные измерений на гидрометрическом посту, расположенном на территории СУАР КНР вблизи границы с Республикой Казахстан: с. Ямату\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"среднемноголетнего стока за период с 1954.2011 гг.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"сток\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"естественный сток\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"бытовой сток\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент корреляции\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"температура воздуха\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"атмосферных осадков\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"расход воды\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент вариации\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Площадь оледенения\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8212,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 739,
+    "total_tokens": 8951
+  }
+}

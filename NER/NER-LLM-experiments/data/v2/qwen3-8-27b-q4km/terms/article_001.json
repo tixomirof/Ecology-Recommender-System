@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-906",
+  "object": "chat.completion",
+  "created": 1795676827,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_001\",\n\"annotations\": [\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"составление геоботанических описаний\"\n    },\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"учеты млекопитающих\"\n    },\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"зимние учеты млекопитающих и птиц\"\n    },\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"стационарных ловушко-ли-ниях и ловчих канавках\"\n    },\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"рекогносцировочных маршрутов\"\n    },\n    {\n        \"category\": \"METHOD\",\n        \"surface\": \"коэффициент Коула\"\n    },\n    {\n        \"category\": \"OBJECT\",\n        \"surface\": \"виды растений и животных южного происхождения\"\n    },\n    {\n        \"category\": \"OBJECT\",\n        \"surface\": \"среднетаежных экосистемах юга Архангельской области в междуречье Ваги и Северной Двины\"\n    },\n    {\n        \"category\": \"OBJECT\",\n        \"surface\": \"сосудистых растений\"\n    },\n    {\n        \"category\": \"OBJECT\",\n        \"surface\": \"млекопитающих южного происхождения\"\n    },\n    {\n        \"category\": \"OBJECT\",\n        \"surface\": \"неморальные виды растений\"\n    },\n    {\n        \"category\": \"DATA\",\n        \"surface\": \"более 600 геоботанических описаний\"\n    },\n    {\n        \"category\": \"DATA\",\n        \"surface\": \"от 200 до 500 ло-вушко-суток\"\n    },\n    {\n        \"category\": \"DATA\",\n        \"surface\": \"120-300 канавко-суток\"\n    },\n    {\n        \"category\": \"DATA\",\n        \"surface\": \"3520 км\"\n    },\n    {\n        \"category\": \"DATA\",\n        \"surface\": \"42 вида млекопитающих\"\n    },\n    {\n        \"category\": \"METRIC\",\n        \"surface\": \"постоянство видов\"\n    },\n    {\n        \"category\": \"METRIC\",\n        \"surface\": \"коэффициент Коула\"\n    },\n    {\n        \"category\": \"METRIC\",\n        \"surface\": \"видовой насыщенности\"\n    },\n    {\n        \"category\": \"METRIC\",\n        \"surface\": \"численность\"\n    },\n    {\n        \"category\": \"METRIC\",\n        \"surface\": \"лесистость\"\n    }\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 11632,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 658,
+    "total_tokens": 12290
+  }
+}

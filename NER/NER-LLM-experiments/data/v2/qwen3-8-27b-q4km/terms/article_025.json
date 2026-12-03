@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-597",
+  "object": "chat.completion",
+  "created": 1795678462,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_025\",\n\"annotations\": [\n{\n\"category\": \"METHOD\",\n\"surface\": \"сравнительной оценки биогазовых установок\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"методике для выполнения технико-экономического обоснования проектов чистого производства\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"моделью «input-output»\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"биогазовых установок\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"органических отходов\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"пивной дробины\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"навоза\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"помета\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"зерноотходов\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"технические характеристики биогазовых установок\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"Показатели эколого-экономической эффективности установок\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"10 лет эксплуатации\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"стоимость жизненного цикла\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"углеродный след\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Чистая годовая экономия\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Период окупаемости\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Чистый дисконтированный доход\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Сокращение выбросов СО2\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Затраты ЖЦ на единицу получения энергии\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Затраты ЖЦ на 1 т отходов\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Затраты ЖЦ на 1 т С02 экв.\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10000,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 552,
+    "total_tokens": 10552
+  }
+}

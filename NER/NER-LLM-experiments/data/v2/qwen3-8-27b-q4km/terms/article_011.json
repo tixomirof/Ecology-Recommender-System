@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-439",
+  "object": "chat.completion",
+  "created": 1795677682,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_011\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"ансамбля из 25 моделей общей циркуляции атмосферы и океана (МОЦАО)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"региональной климатической модели с разрешением 25x25 км\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"методом кригинга\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"водосборах крупных водохранилищ ГЭС России\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Волжско-Камский каскад (ВКК)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Саяно-Шушенская\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Зейская\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Бурейс-кая ГЭС\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данных наблюдений за 1966-2010 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данных наблюдений на метеорологических станциях, расположенных в бассейне р. Енисей в пределах водосбора водохранилища Саяно-Шушенской ГЭС (СШ ГЭС) за период 1960 - 2012 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"За период 1966-2012 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"сценариев радиационного внешнего воздействия на глобальный климат: ЯСР 4.5 (вариант слабого потепления) и ЯСР 8.5 (вариант сильного потепления)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"температуры воздуха\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"сумм осадков\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"слоя стока\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"межмодельные стандартные отклонения\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"повторяемость интенсивных осадков\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"продолжительности сухих периодов\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"объема стока\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8651,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 713,
+    "total_tokens": 9364
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-95",
+  "object": "chat.completion",
+  "created": 1795678339,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_022\",\n\"annotations\": [\n{\n\"category\": \"METHOD\",\n\"surface\": \"программно-вычислительного комплекса «Корректива»\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"геоинформационной системы SAGA\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"Решатель задач линейного программирования lp_solve\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"электронных таблицах Microsoft Excel\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"методов комбинаторного моделирования\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"топливно-энергетического комплекса Вьетнама\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"выбросов парниковых газов\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"энергетической безопасности\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"исходные данные для первого модуля «Коррективы»\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"Балансовые таблицы для всех видов энергоресурсов\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"удельные выбросы Xcp вредных веществ c в атмосферу\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"предельно допустимые выбросы (Ec1) вредных веществ c в атмосферу\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"интенсивность использования технологических способов функционирования энергетических объектов\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"объемы потребления отдельных видов топлива и энергии\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"объемы запасов топлива\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"издержки, связанные с функционированием отраслей ТЭК\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"ущерб от дефицита по каждому виду топлива и энергии\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 514,
+    "total_tokens": 10402
+  }
+}

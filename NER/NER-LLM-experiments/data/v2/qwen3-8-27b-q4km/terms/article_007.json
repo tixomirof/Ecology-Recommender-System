@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-48",
+  "object": "chat.completion",
+  "created": 1795677516,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_007\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"криогенных почвах лиственничников Центральной Эвенкии\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"криозема гомогенного\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"микробных комплексов\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"искусственным прогреванием мерзлоты\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"газоанализатора Li-Cor 6200\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"методом газовой хроматографии\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"методом субстрат-индуцированного дыхания (СИД)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"агрохимический и микробиологический анализ почвы\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"3 подготовленных площадки (5х5 м)\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"два экспериментальных участка (№1 и №2), заложенных в 2011 г.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"10,6 ppm\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"7,1 ppm\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"9.23 ppm\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"7.74 ppm\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"354 мкг С / г почвы\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"эмиссию метана\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"концентраций CO 2 и CH4\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"базальное дыхание (БД)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"микробную биомассу (БМ)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"метаболический коэффициент (qCO2)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"температуры нагревания почвенного слоя\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4904,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 675,
+    "total_tokens": 5579
+  }
+}

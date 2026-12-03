@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-686",
+  "object": "chat.completion",
+  "created": 1795677868,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_014\",\n\"annotations\": [\n{\n\"category\": \"METHOD\",\n\"surface\": \"дендрохронологические измерения\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"радиоуглеродными датировками\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"измерения анатомии, плотности, изотопного состава и химии древесины\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"анализ материала и экспедиции 2014 г.\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"дельта р. Лены\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"плавник\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"погребенная древесина\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"лиственницы (Larix spp.)\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"материалов экспедиционных работ 2013-2014 гг.\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"субфоссильных останков\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"ширина годичных колец\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"летняя температура\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"частоту лесных пожаров\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"терригенные потоки органического вещества\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7638,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 391,
+    "total_tokens": 8029
+  }
+}

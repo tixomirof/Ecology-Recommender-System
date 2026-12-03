@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-49",
+  "object": "chat.completion",
+  "created": 1795678372,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_023\",\n\"annotations\": [\n{\n\"category\": \"OBJECT\",\n\"surface\": \"судовые энергетические установки\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"двухтопливные двигатели\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"судовые дизельные электростанции\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"дизель-генераторные агрегаты\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"полупроводникового преобразователя частоты\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"эксплуатационные испытания\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"опытные данные загрузки дизелъ-генераторных агрегатов нефтяного танкера\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"182 аварийных случая\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"содержание в них оксидов серы (SO ), азота (N0 ) и твердых частиц\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"расход топлива\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"частота электрической энергии\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"Экономия топлива\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9782,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 357,
+    "total_tokens": 10139
+  }
+}

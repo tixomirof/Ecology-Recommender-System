@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-168",
+  "object": "chat.completion",
+  "created": 1795677798,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_013\",\n\"annotations\": [\n{\"category\": \"METHOD\", \"surface\": \"биохимический мониторинг\"},\n{\"category\": \"METHOD\", \"surface\": \"высокотемпературного (680 °C) каталитического сожжения\"},\n{\"category\": \"METHOD\", \"surface\": \"высокотемпературного (930 °C) каталитического сожжения\"},\n{\"category\": \"METHOD\", \"surface\": \"измерение активности соответствующих ферментов катаболизма\"},\n{\"category\": \"METHOD\", \"surface\": \"измерение активностей ферментов ЭТС, щелочной фосфатазы и протеазы\"},\n{\"category\": \"OBJECT\", \"surface\": \"арктических морей России\"},\n{\"category\": \"OBJECT\", \"surface\": \"растворённого и взвешенного органического вещества (ОВ)\"},\n{\"category\": \"OBJECT\", \"surface\": \"ледовых структур\"},\n{\"category\": \"OBJECT\", \"surface\": \"психрофильных гидробионтов\"},\n{\"category\": \"DATA\", \"surface\": \"биохимические данные, полученные в ходе экспедиционных исследований\"},\n{\"category\": \"DATA\", \"surface\": \"более, чем за 20 лет (1991—2013 гг.)\"},\n{\"category\": \"METRIC\", \"surface\": \"концентрации растворённого и взвешенного ОВ\"},\n{\"category\": \"METRIC\", \"surface\": \"скорости трансформации ОВ\"},\n{\"category\": \"METRIC\", \"surface\": \"биохимический состав\"},\n{\"category\": \"METRIC\", \"surface\": \"концентрация растворённого органического углерода (Сорг)\"},\n{\"category\": \"METRIC\", \"surface\": \"концентрации основных биохимических компонентов ВОВ и взвешенный Сорг\"},\n{\"category\": \"METRIC\", \"surface\": \"активности ферментов ЭТС\"},\n{\"category\": \"METRIC\", \"surface\": \"активности щелочной фосфатазы\"},\n{\"category\": \"METRIC\", \"surface\": \"активности протеазы\"},\n{\"category\": \"METRIC\", \"surface\": \"молярное отношение углерода, азота и фосфора в нём (С: N Р)\"},\n{\"category\": \"METRIC\", \"surface\": \"энергия активации\"}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 20032,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 549,
+    "total_tokens": 20581
+  }
+}

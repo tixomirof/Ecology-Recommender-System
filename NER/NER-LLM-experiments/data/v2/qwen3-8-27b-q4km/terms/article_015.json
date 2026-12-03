@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-630",
+  "object": "chat.completion",
+  "created": 1795677919,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_015\",\n\"annotations\": [\n{\"category\": \"METHOD\", \"surface\": \"геотермические и гидрогеологические наблюдения\"},\n{\"category\": \"METHOD\", \"surface\": \"химических анализов\"},\n{\"category\": \"OBJECT\", \"surface\": \"надмерзлотные воды\"},\n{\"category\": \"OBJECT\", \"surface\": \"слой сезонного протаивания грунтов\"},\n{\"category\": \"OBJECT\", \"surface\": \"стационар «Туймаада»\"},\n{\"category\": \"OBJECT\", \"surface\": \"грунты\"},\n{\"category\": \"DATA\", \"surface\": \"геотермических данных\"},\n{\"category\": \"DATA\", \"surface\": \"режимные наблюдения за уровнем и химическим составом надмерзлотных вод деятельного слоя проводились сотрудниками Института мерзлотоведения им. П.И. Мельникова СО РАН в 1993-2001 гг.\"},\n{\"category\": \"DATA\", \"surface\": \"три скважины по профилю на разных элементах рельефа\"},\n{\"category\": \"DATA\", \"surface\": \"с 2011 по 2014 г.\"},\n{\"category\": \"METRIC\", \"surface\": \"мощность слоя сезонного протаивания\"},\n{\"category\": \"METRIC\", \"surface\": \"температура грунтов\"},\n{\"category\": \"METRIC\", \"surface\": \"минерализация надмерзлотных вод\"},\n{\"category\": \"METRIC\", \"surface\": \"засоленность\"},\n{\"category\": \"METRIC\", \"surface\": \"глубина залегания уровня подземных вод\"},\n{\"category\": \"METRIC\", \"surface\": \"химический состав\"}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6027,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 401,
+    "total_tokens": 6428
+  }
+}

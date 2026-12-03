@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-851",
+  "object": "chat.completion",
+  "created": 1795678502,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_026\",\n\"annotations\": [\n{\n\"category\": \"METHOD\",\n\"surface\": \"методика долгосрочного прогнозирования параметров и режимов работы энергокомплекса ВЭС-ГЭС\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"метод наименьших квадратов\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"сценарный подход\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"глобальные и региональные климатические модели\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"энергетический комплекс ВЭС-ГЭС\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"ресурсы ветровой и гидравлической энергии\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"глобальные климатические изменения\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"многолетних рядов наблюдений за приходом ветровой и гидравлической энергии\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"цифровые карты и таблицы, в которых содержится информация об изменениях ресурсов ветровой и гидравлической энергии в процентах по отношению к периоду 1980-1999 гг.\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"данные об изменении годового объёма стока к периодам 2011-2030 гг., 2041-2060 гг. и 2080-2099 гг.\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"данные об изменении среднегодовых значений скорости ветра к периодам 2011-2030 гг., 2041-2060 гг.\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"среднегодовая выработка энергии ВЭС\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"среднегодовая выработка энергии ГЭС\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"годовой сток реки\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"среднегодовая скорость ветра\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"показатели технико-экономической эффективности (NPV, PI, IRR, DPB)\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10508,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 572,
+    "total_tokens": 11080
+  }
+}

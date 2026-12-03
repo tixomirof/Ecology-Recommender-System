@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-954",
+  "object": "chat.completion",
+  "created": 1795678071,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_017\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"зимний Азиатский антициклон\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Азорском максимуме\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Исландском минимуме\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Северотихоокеанских ЦДА\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"рассчитаны средние многолетние характеристики\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"составлены диаграммы изменения координат и давления\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"материалы Справочной монографии [1] и Синоптические бюллетени [2]\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"промежутке времени с 1950 по 2010 гг.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"давление в центре\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"широта\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"долгота\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 365,
+    "total_tokens": 3923
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-203",
+  "object": "chat.completion",
+  "created": 1795677554,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_008\",\n\"annotations\": [\n{\n\"category\": \"OBJECT\",\n\"surface\": \"российской Арктики\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"Ненецкого автономного округа\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"полуострове Ямал\"\n},\n{\n\"category\": \"OBJECT\",\n\"surface\": \"нефтегазовых месторождений суши и прибрежных зон\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"Анализ концептуальных документов ООН по окружающей среде и развитию\"\n},\n{\n\"category\": \"METHOD\",\n\"surface\": \"исследование исторического опыта освоения российской Арктики\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"концептуальных документов ООН по окружающей среде и развитию\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"исторического опыта освоения российской Арктики\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"5,2-6,2 млн км2\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"50-60 млрд т.у.т.\"\n},\n{\n\"category\": \"DATA\",\n\"surface\": \"до 1 000 т нефти в сутки\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"устойчивое развитие\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"площадь континентального шельфа России\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"потенциальные ресурсы углеводородов\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"дебиты нефтяных и газовых скважин\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"нефтяные запасы\"\n},\n{\n\"category\": \"METRIC\",\n\"surface\": \"запасов газа\"\n}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 474,
+    "total_tokens": 8673
+  }
+}

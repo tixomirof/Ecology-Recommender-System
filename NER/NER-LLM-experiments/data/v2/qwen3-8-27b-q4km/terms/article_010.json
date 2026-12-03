@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-917",
+  "object": "chat.completion",
+  "created": 1795677633,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_010\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"экосистемах Республики Алтай\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"лесных экосистемах РА\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"деградированных сельхозугодий РА\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"оценки современных пулов углерода\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент пересчета 0,5\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 3,67\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 0,2\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 0,11\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 1,15\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"ГИС-технологий\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"инструментальных измерений\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данные государственного лесного реестра по РА на начало 2014 г.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"около 10 Кт углерода\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"около 280 тыс. га\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"около 0,3 Мт\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"баланс углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"депонирование углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"эмиссия углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"запас углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"эмиссия СО2-экв.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"фитомасса\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9017,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 641,
+    "total_tokens": 9658
+  }
+}

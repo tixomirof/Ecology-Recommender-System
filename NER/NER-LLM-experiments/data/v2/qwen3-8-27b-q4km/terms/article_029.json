@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-865",
+  "object": "chat.completion",
+  "created": 1795678611,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_029\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"линейной интерполяции (экстраполяции)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"расчет\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"почв с ненарушенным сложением\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"территории Казахстана\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"химические и физические показатели почвы с ненарушенным сложением, полученные на территории Казахстана эмпирическим путем разными авторами и опубликованные в различное время в источниках [4, 6, 7, 12, 13, 14, 15]\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"почвенной карты Казахстана масштаба 1:5 ООО ООО и Карты земельных ресурсов Казахстана масштаба 1: 7 500 ООО\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"запасы органического углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"содержание гумуса\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"объемная масса\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"доля крупных фракций\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Запас углерода\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 411,
+    "total_tokens": 8547
+  }
+}

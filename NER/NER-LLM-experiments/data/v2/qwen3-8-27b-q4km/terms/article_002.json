@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-955",
+  "object": "chat.completion",
+  "created": 1795676869,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_002\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"методов дендрохронологии и дендроклиматологии\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"статистическую обработку данных проводили с использованием программы MS Excel 2000\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"бурава Haglof (Sweden)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"корреляционный анализ\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"сосны обыкновенной\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"Бугульминско-Белебеевской возвышенности\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"экспозициям склона\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Материал для дендрохронологического исследования отбирали в лесостепной зоне Бугульминско-Белебеевской возвышенности в 2010—2013 гг.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Сбор материала проводили на семи пробных площадях\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Модельные деревья (по пять с каждой пробной площади)\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"ежемесячные климатические данные метеостанции г. Туймазы\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данные на момент интенсивного роста деревьев (1960—1990 гг.)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"радиального прироста\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"приземной температуре воздуха\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"количеству осадков\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент парной и множественной корреляции\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Сила влияния температуры воздуха (А) и осадков (В) на радиальный прирост сосны\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4084,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 628,
+    "total_tokens": 4712
+  }
+}

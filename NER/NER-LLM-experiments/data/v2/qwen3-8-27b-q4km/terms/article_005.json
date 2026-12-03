@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-233",
+  "object": "chat.completion",
+  "created": 1795677013,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_005\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"экосистемах Республики Алтай\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"дерново-подзолистых и серых лесных почвах Русского Алтая\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"оценки современных пулов углерода\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент пересчета 0,5\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 3,67\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 0,2\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 0,11\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 0,05\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"коэффициент 1,15\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"ГИС-технологий\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"эколого-геохимическая оценка\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"пДк по A. Kloke (1980)\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"данные государственного лесного реестра по РА на начало 2014 г.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"около 10 Кт углерода\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"около 0,3 Мт\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"баланс углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"эмиссии СО2-экв.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"депонирования углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"запасы углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"содержание гумусовых веществ\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент биологического поглощения\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9246,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 665,
+    "total_tokens": 9911
+  }
+}

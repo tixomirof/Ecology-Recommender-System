@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-396",
+  "object": "chat.completion",
+  "created": 1795678661,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_030\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"экономическая оценка\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Секторальный анализ\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Количественный анализ\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"сверхкритических и ультрасверх-критических технологий\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Сжигание угля в кипящем слое\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"газификацией угля\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Улавливание и хранение Со2\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Системы улавливания после сжигания\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Системы улавливания до сжигания\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Системы сжигания угля в чистом кислороде\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"модернизация углеэнергетических объектов\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"внедрение энергосберегающих технологий\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"развитие энергоаудита\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"углеэнергетических технологий\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"уголь\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"углеэнергетический сектор\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"углепромышленных регионов России\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"электростанций\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"угольной промышленности\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"0,78 ту.т/1000 долл. США\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"39-47% существующего годового потребления энергии\"\n    },\n    {\n      \"surface\": \"360 млн т СО2-экв.\",\n      \"category\": \"DATA\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"300 млн т СО2-экв.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"170 млн т СО2-экв.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"540-566 °С\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"250 бар\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"590 °С\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"энергоэффективность\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"энергоемкость\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"выбросы парниковых газов\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"теплового КПД\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"производительности котла\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"эмиссия углекислого газа\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"конкурентоспособность\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6427,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 1018,
+    "total_tokens": 7445
+  }
+}

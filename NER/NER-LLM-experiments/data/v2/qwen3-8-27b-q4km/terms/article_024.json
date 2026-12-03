@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-178",
+  "object": "chat.completion",
+  "created": 1795678421,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_024\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"наилучших доступных технологий\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Расчетным путем\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"инструментальное обнаружение эмиссий метана\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"электронный кадастр выбросов (ЭКВ) парниковых газов\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"ОАО «Газпром»\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"выбросы парниковых газов\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"метан\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"диоксид углерода\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"общий потенциал эмиссии парниковых газов по ОАО «Газпром» за 2010 г. составил более 137 млн т СО2-эквивалента\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Динамика выбросов парниковых газов ОАО «Газпром», 2008—2012 гг.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"потенциал эмиссии парниковых газов\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"выбросы парниковых газов\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"коэффициент эмиссии метана\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"Уровень использования ПНГ\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5774,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 485,
+    "total_tokens": 6259
+  }
+}

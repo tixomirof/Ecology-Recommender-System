@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-907",
+  "object": "chat.completion",
+  "created": 1795677454,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_006\",\n  \"annotations\": [\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"метод расчета углеродного баланса России\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"методику расчета продуктивности российских лесов по чистому ежегодному приросту запаса стволовой древесины\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"Методика ЦЭПЛ оценивает углеродный бюджет леса по балансу накоплений разных лет\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"программа, разработанная Центром по экологии и продуктивности лесов (ЦЭПЛ РАН)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"углеродный баланс России\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"углекислого газа\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"биотой суши РФ и океаном\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"российские леса\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"нелесными биомами России\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"управляемые леса\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"за период с 1990 по 2010 г.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Национального доклада РФ о кадастре\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"информации ГУЛФ (Государственного учета лесного фонда) и ГЛР\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"с 1990 по 2008 г.\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"за период с 1990 по 2010 гг.\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"поглощение углекислого газа\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"выбросы\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"концентрация СО2\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"чистая продукция экосистем (NEP)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"чистая первичная продукция биома\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"гетеротрофное дыхание\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"нетто-депонирования (чистая биомная продукция - NBP; Net Biome Production)\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"депонирования углерода\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"поглощающей способности биоты\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"удельные выбросы\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 14045,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 831,
+    "total_tokens": 14876
+  }
+}

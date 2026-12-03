@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-61",
+  "object": "chat.completion",
+  "created": 1795676961,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"article_id\": \"article_004\",\n\"annotations\": [\n{\"category\": \"METHOD\", \"surface\": \"математическая ресурсосберегающая модель режима орошения люцерны\"},\n{\"category\": \"METHOD\", \"surface\": \"симуляция различных сценариев\"},\n{\"category\": \"METHOD\", \"surface\": \"комплексный метод Будыко-Зубенок\"},\n{\"category\": \"METHOD\", \"surface\": \"расчетной программы\"},\n{\"category\": \"OBJECT\", \"surface\": \"люцерны\"},\n{\"category\": \"OBJECT\", \"surface\": \"Саратовского Заволжья\"},\n{\"category\": \"OBJECT\", \"surface\": \"темно-каштановых почв\"},\n{\"category\": \"DATA\", \"surface\": \"2006-2009 г.г.\"},\n{\"category\": \"DATA\", \"surface\": \"с 21 апреля по 20 октября\"},\n{\"category\": \"DATA\", \"surface\": \"183 дня\"},\n{\"category\": \"DATA\", \"surface\": \"h = 0,8 м\"},\n{\"category\": \"DATA\", \"surface\": \"W™ равна 204 мм\"},\n{\"category\": \"DATA\", \"surface\": \"Wвз 98 мм\"},\n{\"category\": \"DATA\", \"surface\": \"плотностью сложения 1,27 т3/м\"},\n{\"category\": \"DATA\", \"surface\": \"пористостью 52,5 %\"},\n{\"category\": \"DATA\", \"surface\": \"предельно-полевой влагоемкости, в слое почвы 0,8 м составляет 20,1 %\"},\n{\"category\": \"METRIC\", \"surface\": \"водопотребление\"},\n{\"category\": \"METRIC\", \"surface\": \"испаряемость\"},\n{\"category\": \"METRIC\", \"surface\": \"влажность почвы\"},\n{\"category\": \"METRIC\", \"surface\": \"оросительная норма\"},\n{\"category\": \"METRIC\", \"surface\": \"количество поливов\"},\n{\"category\": \"METRIC\", \"surface\": \"влагозапасы расчетного слоя почвы\"},\n{\"category\": \"METRIC\", \"surface\": \"среднесуточная температура воздуха\"},\n{\"category\": \"METRIC\", \"surface\": \"относительная влажность воздуха\"},\n{\"category\": \"METRIC\", \"surface\": \"осадки\"}\n]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10453,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 540,
+    "total_tokens": 10993
+  }
+}

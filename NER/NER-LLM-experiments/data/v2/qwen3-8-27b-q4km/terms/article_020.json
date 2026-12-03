@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-106",
+  "object": "chat.completion",
+  "created": 1795678240,
+  "model": "qwen3.8-27b-q4km:latest",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"article_id\": \"article_020\",\n  \"annotations\": [\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"устьичного аппарата\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"ксилемы\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"дуб монгольский (Quercus mongolica Fisch. ex Ledeb.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"дуб черешчатый (Quercus robur L.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"вяз приземистый (Ulmus pumila L.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"барбарис амурский (Berberis amurensis Rupr.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"ива корзиночная (Salix viminalis L.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"липа мелколистная (Tilia cordata Mill.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"сосна обыкновенная (Pinus sylvestris L.)\"\n    },\n    {\n      \"category\": \"OBJECT\",\n      \"surface\": \"кедр сибирский (Pinus sibirica Du Tour)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"факторными планами с блоками\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"смешанных моделей\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"удаление возрастного тренда\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"анализ корреляционных связей\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"система анализа изображений (Image System Analyser)\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"санного микротома МС-2\"\n    },\n    {\n      \"category\": \"METHOD\",\n      \"surface\": \"дисперсионного анализа\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"Метеорологические данные\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"клоновые саженцы ивы корзиночной, сеянцы дуба монгольского, дуба черешчатого, кедра сибирского, липы мелколистной, барбариса амурского\"\n    },\n    {\n      \"category\": \"DATA\",\n      \"surface\": \"тонкие поперечные срезы древесины\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"плотность устьиц\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"длина устьиц\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"ширина устьиц\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"площадь сосудов ксилемы\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"масса корней и стволика\"\n    },\n    {\n      \"category\": \"METRIC\",\n      \"surface\": \"рост по высоте стволика\"\n    }\n  ]\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7367,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 853,
+    "total_tokens": 8220
+  }
+}
