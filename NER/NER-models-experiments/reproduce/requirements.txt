@@ -1,0 +1,12 @@
+gliner==0.2.26
+gliner2==1.2.5
+huggingface_hub==1.8.0
+numpy==2.4.3
+onnxruntime==1.24.4
+safetensors==0.7.0
+scikit-learn==1.9.1
+scipy==1.17.1
+sentencepiece==0.2.1
+tokenizers==0.22.2
+torch==2.11.0
+transformers==5.1.0

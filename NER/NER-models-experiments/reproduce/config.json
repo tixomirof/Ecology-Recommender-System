@@ -1,0 +1,263 @@
+{
+  "assets": {
+    "gliner-onnx": {
+      "repo": "onnx-community/gliner_multi-v2.1",
+      "revision": "6ddaeb9413b0e71ad8457da1aab378a165b24058",
+      "files": {
+        "added_tokens.json": "030e747c4ca7992a3ac794c6fda9919352c88ae722e85178217cd083b450078d",
+        "config.json": "8aece71b73ca0fbd6dd121ad755deb736e7757d053ced523c2e4959ff446d3f5",
+        "gliner_config.json": "1ef59c57fe6816a155697a5670ca8d0faf0babe13f199a2c2b5b65113399ed72",
+        "special_tokens_map.json": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+        "spm.model": "13c8d666d62a7bc4ac8f040aab68e942c861f93303156cc28f5c7e885d86d6e3",
+        "tokenizer_config.json": "78f866883daf7ee2bc400200a155cdbe9116ed0a6ed597ff573ea2c9862a89a6",
+        "tokenizer.json": "914bd3c8fb7b525af9e23b60d0ec7b1248ddb2b99014efd9c02ebeb022f8cab7",
+        "onnx/model_fp16.onnx": "9cec3c771bfa7e886e029cd013326b13ad7d18f58fac33824f43c106fbdfe920"
+      }
+    },
+    "gliner2-base": {
+      "repo": "fastino/gliner2-base-v1",
+      "revision": "f9634218e53580c56edf0de97ca1a7d3f1c2354e",
+      "files": {
+        "added_tokens.json": "3c274ca559be8b7b18febf616724ec05f8a8abccd428bd2744608f45f7a0b067",
+        "config.json": "33d8aa009deed4b5435d162e08b5a720b252a0084e59d30d366b37da8c0193c5",
+        "special_tokens_map.json": "84ea70143f533d7e99b393d87f20010887a9ac2cba955828ef313886e4e83f4f",
+        "spm.model": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+        "tokenizer_config.json": "4e6c6a8d26478b670692916266438485403b0c54af31fd1a12bab8a465d062e9",
+        "tokenizer.json": "1b7fbabfb4c690bed84c6793bfecae9b8dfe205751b04f9ffd1e76a1e7df9c16",
+        "encoder_config/config.json": "9840a4db70bc007e6b65d336ebe2bddc53bc2ce210dc5757e50d5bb17122f7cd",
+        "model.safetensors": "845fc4bd93c525b86124c58ab4f56c9eacf8587953086b14c501fab25957c007"
+      }
+    },
+    "gliner2-encoder": {
+      "repo": "gravitee-io/gliner4j-gliner2-base-v1",
+      "revision": "1cc3bec2c4f7c78b24baad655d1ad97d4f8df105",
+      "files": {
+        "onnx_fp16/encoder.onnx": "971d275715cc0f48abbc6ebd53550db0269fa0b847a25193efbe35d10975c253"
+      }
+    },
+    "gliner25": {
+      "repo": "fastino/gliner2.5-multi-v1",
+      "revision": "7b005274e82da37dcf1f5fd9d6a2ef413c6a004c",
+      "files": {
+        "config.json": "3e4a96bf01da1094180f2d8998411c1a9fd6e2ae4b5b3e4bc6950318cee95bb7",
+        "tokenizer_config.json": "0bf3ea0873234bd9bfdd3853c440395009ac6365a925b91654daed5396d655e1",
+        "tokenizer.json": "c62446df87ae18ec98b133f8f84fc449a07cc89bbf8ef192a4cb5f9c53777a7a",
+        "encoder_config/config.json": "fa4f9ef2903b5369ab172333aae4574e6a476511d7465845cf59f8360ee18716",
+        "model.safetensors": "c1ff4ec0bc00031c15530b8f3c33d3677f27949e6a0cb52e1247a6224b6c5395"
+      }
+    },
+    "ruscibert": {
+      "repo": "ai-forever/ruSciBERT",
+      "revision": "a721b6c9fdfe83582defdd74f9ad9afb667fb474",
+      "files": {
+        "config.json": "a52683186254937aff9a5749b01c60e616a6bdf5985e3b88b2c7228f2f2f93a3",
+        "merges.txt": "23860c35805af6adc3db12e2f27f2520e357725275261c0749319fab817cadf8",
+        "pytorch_model.bin": "4fe0aa4316b1fedf1e213ff8688266af3ea79f8fd99884945c0be9c5984b89c1",
+        "special_tokens_map.json": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+        "vocab.json": "a9e3742f6594a6dccd8a8889327093c8a072a65818390b62039e219678e3e1c7"
+      }
+    },
+    "nuner-native": {
+      "repo": "numind/NuNER_Zero",
+      "revision": "c90187673f464518dca09f41689184ed6976242c",
+      "files": {
+        "model.safetensors": "27126232d8ec683d74507012846bb36793349f1c48739fe5e72ea7a886f20145"
+      }
+    },
+    "nuner-tokenizer": {
+      "repo": "onnx-community/NuNER_Zero",
+      "revision": "fe2a966130fe3ca7d4c2d1a6366745776f53c021",
+      "files": {
+        "added_tokens.json": "0a4df7f7953a90443fa51b6ca723242f6cb29e7fc34b1f27fc320c8e60de45b7",
+        "gliner_config.json": "aebbf937fd8dcc2502141db616cc5862e61020c2b41520faeb7da5e1b81d32b4",
+        "special_tokens_map.json": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+        "spm.model": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+        "tokenizer_config.json": "cef106fb5c03d234f0af80f7577f1fc90b4317f26c26888d625abba11331dc89",
+        "tokenizer.json": "677203884d026e721115cf0daccf70ec4239545a13d6619e3e66d7151e0c9ce3"
+      }
+    },
+    "nuner-backbone": {
+      "repo": "microsoft/deberta-v3-large",
+      "revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+      "files": {
+        "config.json": "ddec8b81d079d218ce9e54fc0af5d1d5937d6d53b5d42e70c1f251a1cebc830d"
+      }
+    }
+  },
+  "models": {
+    "gliner": {
+      "assets": [
+        "gliner-onnx"
+      ],
+      "schema": [
+        "method",
+        "object",
+        "data",
+        "metric"
+      ],
+      "label_map": {
+        "method": "METHOD",
+        "object": "OBJECT",
+        "data": "DATA",
+        "metric": "METRIC"
+      },
+      "max_words": 112,
+      "max_subtokens": 340,
+      "overlap": 12,
+      "candidate_floor": 0.09,
+      "thresholds": {
+        "METHOD": 0.25,
+        "OBJECT": 0.25,
+        "DATA": 0.25,
+        "METRIC": 0.2
+      },
+      "window_batch_size": 2,
+      "cpu_threads": 1,
+      "decoder_layout": "joint",
+      "cap": null,
+      "published_sha256": "74a8a6a7bb70d2447e72127d5deaf6bfb1404ae648f971ce0b2031deb5afc7d3"
+    },
+    "gliner2": {
+      "assets": [
+        "gliner2-base",
+        "gliner2-encoder"
+      ],
+      "schema": {
+        "research method": "Procedure, algorithm or instrument actually used or developed by the authors.",
+        "object of study": "Entity actually examined in this work, including material, organism, system, process or site.",
+        "research data": "Specific observations, data source, sampling period, sample size or input used for the analysis.",
+        "measured indicator": "Named quantity, index or measured environmental property. Include the property being assessed."
+      },
+      "label_map": {
+        "research method": "METHOD",
+        "object of study": "OBJECT",
+        "research data": "DATA",
+        "measured indicator": "METRIC"
+      },
+      "max_words": 112,
+      "max_subtokens": 340,
+      "overlap": 12,
+      "candidate_floor": 0.24,
+      "thresholds": {
+        "METHOD": 0.7,
+        "OBJECT": 0.7,
+        "DATA": 0.7,
+        "METRIC": 0.7
+      },
+      "window_batch_size": 2,
+      "cpu_threads": 2,
+      "decoder_layout": "joint",
+      "cap": null,
+      "published_sha256": "df7031dddf541addc1f6598ec23e56958a2aaba3a825a7e8a33b007c804ac224"
+    },
+    "gliner25-multi": {
+      "assets": [
+        "gliner25"
+      ],
+      "schema": {
+        "analytical method": "Procedure, algorithm or instrument actually used or developed by the authors.",
+        "scientific instrument": "Procedure, algorithm or instrument actually used or developed by the authors.",
+        "studied ecosystem": "Entity actually examined in this work, including material, organism, system, process or site.",
+        "studied organism or material": "Entity actually examined in this work, including material, organism, system, process or site.",
+        "study site": "Entity actually examined in this work, including material, organism, system, process or site.",
+        "dataset or observations": "Specific observations, data source, sampling period, sample size or input used for the analysis.",
+        "sample size or observation period": "Specific observations, data source, sampling period, sample size or input used for the analysis.",
+        "measured property": "Named quantity, index or measured environmental property. Include the property being assessed.",
+        "quantitative index": "Named quantity, index or measured environmental property. Include the property being assessed."
+      },
+      "label_map": {
+        "analytical method": "METHOD",
+        "scientific instrument": "METHOD",
+        "studied ecosystem": "OBJECT",
+        "studied organism or material": "OBJECT",
+        "study site": "OBJECT",
+        "dataset or observations": "DATA",
+        "sample size or observation period": "DATA",
+        "measured property": "METRIC",
+        "quantitative index": "METRIC"
+      },
+      "max_words": 112,
+      "max_subtokens": 196,
+      "overlap": 12,
+      "candidate_floor": 0.09,
+      "thresholds": {
+        "METHOD": 0.25,
+        "OBJECT": 0.25,
+        "DATA": 0.25,
+        "METRIC": 0.25
+      },
+      "window_batch_size": 2,
+      "cpu_threads": 1,
+      "decoder_layout": "nested",
+      "cap": 8,
+      "published_sha256": "9d29ea6e81e868a9a16c6b45fdbe91e1d06ac7aca6d330b2ddffd0b69263c36d"
+    },
+    "ruscibert": {
+      "assets": [
+        "ruscibert"
+      ],
+      "cpu_threads": 2,
+      "heads_sha256": "1d773b941dbf2cf0c545d1514891b0c3f8200eb371d50d07c055e2d7c3a699c0",
+      "max_subtokens": 256,
+      "overlap": 36,
+      "window_batch_size": 4,
+      "hidden_layers": [
+        -1,
+        -7
+      ],
+      "bio_penalty": -0.5,
+      "bio_transitions": [
+        [
+          0,
+          0,
+          -1000000.0
+        ],
+        [
+          0,
+          0,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.7
+        ]
+      ],
+      "cap": 8,
+      "published_sha256": "a97a4640b299b57e546d379149ca9926ac58cad49da50fe34b210a20a7c65884"
+    },
+    "nuner-zero": {
+      "assets": [
+        "nuner-native",
+        "nuner-tokenizer",
+        "nuner-backbone"
+      ],
+      "label_map": {
+        "метод исследования": "METHOD",
+        "метод анализа": "METHOD",
+        "процедура измерения": "METHOD",
+        "научный прибор": "METHOD",
+        "объект исследования": "OBJECT",
+        "изучаемый организм": "OBJECT",
+        "изучаемый материал": "OBJECT",
+        "исследуемая экосистема": "OBJECT",
+        "исходные данные": "DATA",
+        "источник данных": "DATA",
+        "выборка образцов": "DATA",
+        "период наблюдений": "DATA",
+        "измеряемая величина": "METRIC",
+        "экологический показатель": "METRIC",
+        "критерий качества": "METRIC",
+        "параметр среды": "METRIC"
+      },
+      "threshold": 0.2,
+      "max_words": 128,
+      "max_subtokens": 300,
+      "overlap": 12,
+      "window_batch_size": 2,
+      "cpu_threads": 2,
+      "cap": 8,
+      "published_sha256": "cc0e67540c05e165316144e7d7d1247a61184ea47c1b5a2ee10c28f04d157035"
+    }
+  }
+}
